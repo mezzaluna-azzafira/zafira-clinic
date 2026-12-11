@@ -1,0 +1,3299 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAFIRA AESTHETIC CLINIC — Haute Couture Dermatology &amp; Hair Sanctuary</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --noir-obsidian: #0E0D15;
+            --noir-velvet: #161522;
+            --noir-elevated: #201E30;
+            --champagne-gold: #C9A55C;
+            --champagne-soft: #E5CC94;
+            --champagne-deep: #A6833E;
+            --travertine-bg: #F7F5F0;
+            --alabaster-card: #FFFFFF;
+            --sand-tint: #EFECE4;
+            --ink-primary: #14131D;
+            --ink-secondary: #58566B;
+            --ink-muted: #8C8A9E;
+            --hairline-dark: rgba(255, 255, 255, 0.12);
+            --hairline-light: rgba(20, 19, 29, 0.1);
+
+            --font-editorial: 'Cormorant Garamond', serif;
+            --font-sans: 'Plus Jakarta Sans', sans-serif;
+            --shadow-couture: 0 28px 70px rgba(14, 13, 21, 0.12);
+            --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--travertine-bg);
+            color: var(--ink-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 36px;
+        }
+
+        /* ==================== HAUTE COUTURE STICKY HEADER & MEGA MENU ==================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1200;
+            background: rgba(14, 13, 21, 0.72);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border-bottom: 1px solid var(--hairline-dark);
+            transition: all 0.4s var(--ease-luxe);
+        }
+
+        header.scrolled {
+            background: rgba(14, 13, 21, 0.96);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 82px;
+            padding: 0 40px;
+        }
+
+        .brand-mark {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+            color: #FFFFFF;
+        }
+
+        .brand-monogram {
+            width: 38px;
+            height: 38px;
+            border: 1px solid var(--champagne-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-editorial);
+            font-style: italic;
+            font-size: 1.35rem;
+            color: var(--champagne-soft);
+        }
+
+        .brand-title-wrap strong {
+            display: block;
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .brand-title-wrap small {
+            display: block;
+            font-size: 0.56rem;
+            letter-spacing: 3.2px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+            margin-top: 2px;
+        }
+
+        .nav-items {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+            height: 100%;
+        }
+
+        .nav-item {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-trigger {
+            color: rgba(255, 255, 255, 0.86);
+            text-decoration: none;
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            cursor: pointer;
+            padding: 10px 0;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-trigger::after {
+            content: "";
+            position: absolute;
+            bottom: 4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--champagne-soft);
+            transition: width 0.35s var(--ease-luxe);
+        }
+
+        .nav-item:hover .nav-trigger {
+            color: var(--champagne-soft);
+        }
+
+        .nav-item:hover .nav-trigger::after {
+            width: 100%;
+        }
+
+        .mega-panel {
+            position: fixed;
+            top: 82px;
+            left: 0;
+            right: 0;
+            background: var(--noir-velvet);
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid rgba(201, 165, 92, 0.35);
+            padding: 48px 0 56px;
+            display: none;
+            z-index: 1190;
+            box-shadow: 0 36px 80px rgba(6, 5, 12, 0.75);
+            animation: fadeDrop 0.3s var(--ease-luxe);
+        }
+
+        @keyframes fadeDrop {
+            from {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .nav-item:hover .mega-panel {
+            display: block;
+        }
+
+        .mega-grid-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 52px;
+        }
+
+        .mega-col-title {
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--champagne-gold);
+            margin-bottom: 24px;
+        }
+
+        .mega-side-tabs {
+            display: grid;
+            gap: 16px;
+            border-right: 1px solid var(--hairline-dark);
+            padding-right: 28px;
+        }
+
+        .mega-side-tabs span {
+            font-family: var(--font-editorial);
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--champagne-soft);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .mega-links-3col {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px 36px;
+        }
+
+        .mega-links-3col a {
+            color: rgba(255, 255, 255, 0.84);
+            text-decoration: none;
+            font-size: 0.74rem;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            transition: all 0.25s;
+        }
+
+        .mega-links-3col a:hover {
+            color: var(--champagne-soft);
+            transform: translateX(4px);
+        }
+
+        .btn-book-nav {
+            background: transparent;
+            border: 1px solid var(--champagne-gold);
+            color: var(--champagne-soft);
+            text-decoration: none;
+            padding: 11px 24px;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            line-height: 1.3;
+            text-align: center;
+            transition: all 0.35s var(--ease-luxe);
+        }
+
+        .btn-book-nav:hover {
+            background: var(--champagne-gold);
+            color: var(--noir-obsidian);
+        }
+
+        /* ==================== CINEMATIC EDITORIAL VIDEO HERO ==================== */
+        .hero-couture {
+            position: relative;
+            min-height: 96vh;
+            padding-top: 82px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #FFFFFF;
+            overflow: hidden;
+            background: var(--noir-obsidian);
+        }
+
+        .hero-couture video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.72;
+            filter: contrast(1.06) saturate(1.04);
+            animation: slowZoomHero 24s ease-in-out infinite alternate;
+        }
+
+        @keyframes slowZoomHero {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.08);
+            }
+        }
+
+        .hero-shade {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(14, 13, 21, 0.68) 0%,
+                    rgba(14, 13, 21, 0.28) 48%,
+                    rgba(14, 13, 21, 0.92) 100%);
+        }
+
+        .hero-center-box {
+            position: relative;
+            z-index: 4;
+            max-width: 960px;
+            padding: 90px 24px 70px;
+        }
+
+        .hero-sub-loc {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            font-size: 0.7rem;
+            letter-spacing: 4.5px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+            margin-bottom: 20px;
+        }
+
+        .hero-sub-loc::before,
+        .hero-sub-loc::after {
+            content: "";
+            width: 28px;
+            height: 1px;
+            background: rgba(229, 204, 148, 0.5);
+        }
+
+        .hero-serif-main {
+            font-family: var(--font-editorial);
+            font-size: clamp(3.1rem, 6vw, 5.4rem);
+            font-weight: 300;
+            line-height: 1.04;
+            letter-spacing: -0.5px;
+            margin-bottom: 34px;
+        }
+
+        .hero-serif-main span {
+            display: block;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--champagne-soft);
+        }
+
+        .hero-btn-pair {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-gold-rect {
+            background: var(--champagne-gold);
+            color: var(--noir-obsidian);
+            border: 1px solid var(--champagne-gold);
+            padding: 15px 36px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: all 0.35s var(--ease-luxe);
+        }
+
+        .btn-gold-rect:hover {
+            background: var(--champagne-soft);
+            border-color: var(--champagne-soft);
+            transform: translateY(-2px);
+        }
+
+        .btn-ghost-rect {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            padding: 15px 36px;
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: all 0.35s var(--ease-luxe);
+        }
+
+        .btn-ghost-rect:hover {
+            background: rgba(255, 255, 255, 0.18);
+            border-color: #FFFFFF;
+        }
+
+        .audio-btn-hero {
+            position: absolute;
+            bottom: 78px;
+            right: 36px;
+            z-index: 6;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(14, 13, 21, 0.75);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(229, 204, 148, 0.45);
+            color: var(--champagne-soft);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+
+        .audio-btn-hero:hover {
+            background: var(--champagne-gold);
+            color: var(--noir-obsidian);
+        }
+
+        /* 3 Floating Architectural Metric Boxes */
+        .stats-bar-wrap {
+            position: relative;
+            z-index: 6;
+            margin-top: -52px;
+            margin-bottom: 64px;
+        }
+
+        .stats-3-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            background: var(--noir-velvet);
+            border: 1px solid rgba(201, 165, 92, 0.3);
+            box-shadow: 0 28px 60px rgba(14, 13, 21, 0.25);
+        }
+
+        .stat-cell {
+            padding: 36px 24px;
+            text-align: center;
+            color: #FFFFFF;
+            border-right: 1px solid var(--hairline-dark);
+        }
+
+        .stat-cell:last-child {
+            border-right: none;
+        }
+
+        .stat-cell strong {
+            display: block;
+            font-family: var(--font-editorial);
+            font-size: 2.9rem;
+            font-weight: 400;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-cell span {
+            font-size: 0.66rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+        }
+
+        /* ==================== EDITORIAL SECTION HEADERS ==================== */
+        .section-pad {
+            padding: 96px 0;
+        }
+
+        .center-title-block {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 54px;
+        }
+
+        .kicker-gold {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+            color: var(--champagne-deep);
+            margin-bottom: 10px;
+        }
+
+        .heading-editorial {
+            font-family: var(--font-editorial);
+            font-size: clamp(2.4rem, 4.2vw, 3.5rem);
+            font-weight: 400;
+            color: var(--ink-primary);
+            line-height: 1.08;
+            margin-bottom: 12px;
+        }
+
+        .heading-editorial em {
+            font-style: italic;
+            color: var(--champagne-deep);
+        }
+
+        /* ==================== CASE GALLERY WITH INTERACTIVE SLIDER ==================== */
+        .case-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .case-card {
+            background: var(--noir-velvet);
+            color: #FFFFFF;
+            overflow: hidden;
+            transition: transform 0.4s var(--ease-luxe), box-shadow 0.4s var(--ease-luxe);
+            border: 1px solid rgba(201, 165, 92, 0.2);
+        }
+
+        .case-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-couture);
+        }
+
+        .ba-interactive-frame {
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+            user-select: none;
+        }
+
+        .ba-interactive-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .ba-before-clip {
+            position: absolute;
+            inset: 0;
+            width: 50%;
+            overflow: hidden;
+            border-right: 2px solid var(--champagne-soft);
+        }
+
+        .ba-before-clip img {
+            width: 420px;
+            max-width: none;
+            height: 260px;
+            filter: contrast(0.86) brightness(0.86) sepia(0.18);
+        }
+
+        .ba-tag-mini {
+            position: absolute;
+            top: 12px;
+            background: rgba(14, 13, 21, 0.82);
+            backdrop-filter: blur(6px);
+            color: #FFFFFF;
+            font-size: 0.6rem;
+            letter-spacing: 2px;
+            padding: 4px 10px;
+            text-transform: uppercase;
+        }
+
+        .ba-range-bar {
+            padding: 10px 20px 0;
+            background: var(--noir-velvet);
+        }
+
+        .ba-range-bar input[type="range"] {
+            width: 100%;
+            accent-color: var(--champagne-gold);
+            cursor: ew-resize;
+        }
+
+        .case-info {
+            padding: 16px 22px 22px;
+            cursor: pointer;
+        }
+
+        .case-info strong {
+            display: block;
+            font-size: 0.84rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .case-info span {
+            font-size: 0.66rem;
+            letter-spacing: 2px;
+            color: var(--champagne-soft);
+            text-transform: uppercase;
+        }
+
+        /* ==================== UPGRADED COUTURE POPULAR TREATMENTS ==================== */
+        .pop-filter-bar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 36px;
+        }
+
+        .pop-filter-btn {
+            background: transparent;
+            border: 1px solid var(--hairline-light);
+            color: var(--ink-secondary);
+            padding: 9px 22px;
+            border-radius: 40px;
+            font-family: var(--font-sans);
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s var(--ease-luxe);
+        }
+
+        .pop-filter-btn.active,
+        .pop-filter-btn:hover {
+            background: var(--noir-velvet);
+            border-color: var(--noir-velvet);
+            color: var(--champagne-soft);
+        }
+
+        .popular-4-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .pop-num-card {
+            background: linear-gradient(165deg, #191826 0%, #0E0D15 100%);
+            color: #FFFFFF;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(201, 165, 92, 0.22);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.45s var(--ease-luxe);
+        }
+
+        .pop-num-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--champagne-gold), transparent);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .pop-num-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(229, 204, 148, 0.6);
+            box-shadow: 0 28px 60px rgba(14, 13, 21, 0.28);
+        }
+
+        .pop-num-card:hover::before {
+            opacity: 1;
+        }
+
+        .pop-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .pop-num-badge {
+            font-family: var(--font-editorial);
+            font-size: 1.65rem;
+            font-style: italic;
+            color: var(--champagne-soft);
+            line-height: 1;
+        }
+
+        .pop-meta-pill {
+            font-size: 0.58rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 30px;
+            background: rgba(201, 165, 92, 0.14);
+            border: 1px solid rgba(201, 165, 92, 0.32);
+            color: var(--champagne-soft);
+        }
+
+        .pop-img-frame {
+            position: relative;
+            width: 100%;
+            height: 205px;
+            overflow: hidden;
+            margin-bottom: 18px;
+            cursor: pointer;
+        }
+
+        .pop-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            margin-bottom: 0;
+            transition: transform 0.7s var(--ease-luxe);
+        }
+
+        .pop-num-card:hover .pop-img-frame img {
+            transform: scale(1.08);
+        }
+
+        .pop-img-tag {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(14, 13, 21, 0.82);
+            backdrop-filter: blur(8px);
+            color: #FFFFFF;
+            font-size: 0.58rem;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            padding: 4px 10px;
+        }
+
+        .pop-cat-label {
+            font-size: 0.62rem;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+            margin-bottom: 6px;
+        }
+
+        .pop-num-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .pop-num-card p {
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.74);
+            line-height: 1.65;
+        }
+
+        .pop-footer-row {
+            margin-top: auto;
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pop-price-info small {
+            display: block;
+            font-size: 0.58rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.55);
+        }
+
+        .pop-price-info strong {
+            font-size: 0.88rem;
+            color: var(--champagne-soft);
+            font-weight: 600;
+        }
+
+        .pop-btn-mini {
+            background: var(--champagne-gold);
+            color: var(--noir-obsidian);
+            border: none;
+            padding: 8px 14px;
+            font-size: 0.64rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .pop-btn-mini:hover {
+            background: var(--champagne-soft);
+        }
+
+        /* ==================== RECOMMEND 4 CATEGORY CARDS (COUTURE UPGRADE) ==================== */
+        .recommend-2x2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 76px;
+        }
+
+        .rec-box {
+            background: var(--alabaster-card);
+            border: 1px solid var(--hairline-light);
+            overflow: hidden;
+            box-shadow: var(--shadow-couture);
+            transition: transform 0.4s var(--ease-luxe), border-color 0.4s var(--ease-luxe);
+        }
+
+        .rec-box:hover {
+            transform: translateY(-6px);
+            border-color: rgba(201, 165, 92, 0.55);
+        }
+
+        .rec-banner {
+            position: relative;
+            height: 215px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            color: #FFFFFF;
+            overflow: hidden;
+        }
+
+        .rec-banner-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.8s var(--ease-luxe);
+        }
+
+        .rec-box:hover .rec-banner-bg {
+            transform: scale(1.07);
+        }
+
+        .rec-banner::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(14, 13, 21, 0.15) 0%,
+                    rgba(14, 13, 21, 0.88) 100%);
+            z-index: 1;
+        }
+
+        .rec-banner-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .rec-banner-content span {
+            display: inline-block;
+            font-size: 0.64rem;
+            font-weight: 600;
+            letter-spacing: 2.8px;
+            color: var(--champagne-soft);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .rec-banner-content h3 {
+            font-family: var(--font-editorial);
+            font-size: 2.3rem;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .rec-banner-content p {
+            font-size: 0.76rem;
+            color: rgba(255, 255, 255, 0.78);
+            margin-top: 6px;
+        }
+
+        .rec-links-list {
+            padding: 24px 30px 28px;
+            list-style: none;
+            display: grid;
+            gap: 6px;
+        }
+
+        .rec-links-list li a {
+            text-decoration: none;
+            color: var(--ink-primary);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--hairline-light);
+            padding: 11px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.25s var(--ease-luxe);
+        }
+
+        .rec-links-list li:last-child a {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+
+        .rec-item-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .rec-mini-tag {
+            font-size: 0.56rem;
+            font-weight: 600;
+            letter-spacing: 1.4px;
+            padding: 3px 8px;
+            background: var(--sand-tint);
+            color: var(--champagne-deep);
+            border-radius: 20px;
+        }
+
+        .rec-arrow-icon {
+            color: var(--champagne-deep);
+            font-size: 0.85rem;
+            transition: transform 0.25s var(--ease-luxe);
+        }
+
+        .rec-links-list li a:hover {
+            color: var(--champagne-deep);
+            padding-left: 6px;
+        }
+
+        .rec-links-list li a:hover .rec-arrow-icon {
+            transform: translateX(5px);
+        }
+
+        /* ==================== WHY US EDITORIAL + 4 PILLARS ==================== */
+        .why-section {
+            background: linear-gradient(180deg, var(--travertine-bg) 0%, #EFECE4 100%);
+            padding: 108px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .why-top-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 64px;
+            align-items: center;
+            margin-bottom: 64px;
+        }
+
+        .why-quote-box {
+            margin: 26px 0 28px;
+            padding: 18px 24px;
+            border-left: 2px solid var(--champagne-gold);
+            background: rgba(255, 255, 255, 0.65);
+            font-family: var(--font-editorial);
+            font-style: italic;
+            font-size: 1.32rem;
+            color: var(--ink-primary);
+            line-height: 1.45;
+        }
+
+        .why-signature-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 20px;
+            border-top: 1px solid var(--hairline-light);
+        }
+
+        .why-sig-name {
+            font-family: var(--font-editorial);
+            font-style: italic;
+            font-size: 1.75rem;
+            color: var(--champagne-deep);
+            line-height: 1;
+        }
+
+        .why-sig-role {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            margin-top: 4px;
+        }
+
+        .why-cert-badges {
+            display: flex;
+            gap: 10px;
+        }
+
+        .why-cert-pill {
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            padding: 7px 14px;
+            border: 1px solid rgba(201, 165, 92, 0.45);
+            background: #FFFFFF;
+            color: var(--ink-primary);
+        }
+
+        .why-visual-collage {
+            position: relative;
+            padding-bottom: 42px;
+            padding-left: 36px;
+        }
+
+        .why-main-photo {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            box-shadow: 0 32px 70px rgba(14, 13, 21, 0.18);
+            border: 1px solid rgba(201, 165, 92, 0.3);
+        }
+
+        .why-inset-photo {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 215px;
+            height: 240px;
+            object-fit: cover;
+            border: 6px solid var(--travertine-bg);
+            box-shadow: 0 22px 50px rgba(14, 13, 21, 0.24);
+        }
+
+        .why-floating-crest {
+            position: absolute;
+            top: 24px;
+            right: -14px;
+            background: var(--noir-velvet);
+            color: var(--champagne-soft);
+            padding: 16px 22px;
+            border: 1px solid rgba(201, 165, 92, 0.45);
+            text-align: center;
+            box-shadow: 0 18px 40px rgba(14, 13, 21, 0.28);
+        }
+
+        .why-floating-crest strong {
+            display: block;
+            font-family: var(--font-editorial);
+            font-size: 1.7rem;
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        .why-floating-crest span {
+            font-size: 0.56rem;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.78);
+        }
+
+        /* ==================== INTERACTIVE KINETIC PILLAR CARDS ==================== */
+        .pillars-4-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .pillar-navy-card {
+            position: relative;
+            background: linear-gradient(155deg, #1A1829 0%, #0D0C14 100%);
+            color: #FFFFFF;
+            padding: 36px 26px 32px;
+            text-align: left;
+            border: 1px solid rgba(201, 165, 92, 0.24);
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.55s var(--ease-luxe), border-color 0.4s var(--ease-luxe), box-shadow 0.55s var(--ease-luxe);
+            animation: pillarFloat 6s ease-in-out infinite;
+        }
+
+        .pillar-navy-card:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .pillar-navy-card:nth-child(2) {
+            animation-delay: 1.5s;
+        }
+
+        .pillar-navy-card:nth-child(3) {
+            animation-delay: 3s;
+        }
+
+        .pillar-navy-card:nth-child(4) {
+            animation-delay: 4.5s;
+        }
+
+        @keyframes pillarFloat {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        .pillar-navy-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(280px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
+                    rgba(229, 204, 148, 0.18),
+                    transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .pillar-navy-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--champagne-soft), var(--champagne-gold), transparent);
+            transition: left 0.75s var(--ease-luxe);
+        }
+
+        .pillar-navy-card:hover {
+            animation-play-state: paused;
+            transform: translateY(-12px) scale(1.015);
+            border-color: rgba(229, 204, 148, 0.68);
+            box-shadow: 0 30px 65px rgba(14, 13, 21, 0.35);
+        }
+
+        .pillar-navy-card:hover::before {
+            opacity: 1;
+        }
+
+        .pillar-navy-card:hover::after {
+            left: 100%;
+        }
+
+        .pillar-watermark {
+            position: absolute;
+            right: 16px;
+            bottom: -14px;
+            font-family: var(--font-editorial);
+            font-style: italic;
+            font-size: 5.5rem;
+            font-weight: 300;
+            color: rgba(201, 165, 92, 0.06);
+            line-height: 1;
+            pointer-events: none;
+            transition: transform 0.5s var(--ease-luxe), color 0.5s ease;
+        }
+
+        .pillar-navy-card:hover .pillar-watermark {
+            transform: scale(1.12) translateY(-6px);
+            color: rgba(201, 165, 92, 0.14);
+        }
+
+        .pillar-top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .pillar-roman {
+            font-family: var(--font-editorial);
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--champagne-soft);
+        }
+
+        .pillar-icon-ring {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 165, 92, 0.38);
+            background: rgba(201, 165, 92, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--champagne-soft);
+            font-size: 0.9rem;
+            transition: all 0.4s var(--ease-luxe);
+        }
+
+        .pillar-navy-card:hover .pillar-icon-ring {
+            background: var(--champagne-gold);
+            color: var(--noir-obsidian);
+            transform: rotate(12deg) scale(1.08);
+        }
+
+        .pillar-navy-card strong {
+            display: block;
+            font-family: var(--font-editorial);
+            font-size: 1.55rem;
+            font-weight: 400;
+            color: #FFFFFF;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .pillar-navy-card:hover strong {
+            color: var(--champagne-soft);
+        }
+
+        .pillar-navy-card p {
+            font-size: 0.79rem;
+            color: rgba(255, 255, 255, 0.72);
+            line-height: 1.72;
+            margin-bottom: 20px;
+        }
+
+        .pillar-metric-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+            padding-top: 14px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+        }
+
+        .pillar-metric-tag i {
+            font-size: 0.55rem;
+            color: var(--champagne-gold);
+        }
+
+        /* ==================== BESPOKE FIND BY CONCERN ==================== */
+        .concern-wrap {
+            position: relative;
+            padding: 108px 0;
+            background:
+                radial-gradient(circle at 85% 20%, rgba(201, 165, 92, 0.14) 0%, transparent 50%),
+                linear-gradient(160deg, #13121D 0%, #0B0A11 100%);
+            color: #FFFFFF;
+            overflow: hidden;
+            border-top: 1px solid rgba(201, 165, 92, 0.25);
+            border-bottom: 1px solid rgba(201, 165, 92, 0.25);
+        }
+
+        .concern-split-layout {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 54px;
+            align-items: center;
+        }
+
+        .concern-search-bar {
+            position: relative;
+            max-width: 440px;
+            margin-bottom: 24px;
+        }
+
+        .concern-search-bar input {
+            width: 100%;
+            height: 46px;
+            padding: 0 18px 0 44px;
+            border-radius: 40px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(229, 204, 148, 0.28);
+            color: #FFFFFF;
+            font-family: var(--font-sans);
+            font-size: 0.82rem;
+            transition: border-color 0.3s;
+        }
+
+        .concern-search-bar input:focus {
+            outline: none;
+            border-color: var(--champagne-gold);
+            background: rgba(255, 255, 255, 0.09);
+        }
+
+        .concern-search-bar i {
+            position: absolute;
+            left: 17px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--champagne-soft);
+            font-size: 0.82rem;
+        }
+
+        .concern-tabs-row {
+            display: flex;
+            gap: 28px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            margin-bottom: 26px;
+            width: fit-content;
+        }
+
+        .c-tab {
+            background: none;
+            border: none;
+            padding: 12px 4px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.52);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.25s;
+        }
+
+        .c-tab.active,
+        .c-tab:hover {
+            color: var(--champagne-soft);
+            border-bottom-color: var(--champagne-gold);
+        }
+
+        .concern-pills-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 11px;
+        }
+
+        .c-pill {
+            padding: 10px 20px;
+            border-radius: 40px;
+            border: 1px solid rgba(229, 204, 148, 0.26);
+            background: rgba(255, 255, 255, 0.04);
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 0.69rem;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s var(--ease-luxe);
+        }
+
+        .c-pill:hover {
+            border-color: var(--champagne-soft);
+            background: rgba(201, 165, 92, 0.14);
+            transform: translateY(-2px);
+        }
+
+        .c-pill.selected {
+            background: var(--champagne-gold);
+            border-color: var(--champagne-gold);
+            color: var(--noir-obsidian);
+            font-weight: 700;
+            box-shadow: 0 10px 28px rgba(201, 165, 92, 0.32);
+        }
+
+        .concern-prescription-card {
+            background: linear-gradient(165deg, rgba(32, 30, 48, 0.92) 0%, rgba(18, 17, 28, 0.96) 100%);
+            border: 1px solid rgba(201, 165, 92, 0.38);
+            box-shadow: 0 34px 80px rgba(0, 0, 0, 0.55);
+            overflow: hidden;
+            transition: all 0.4s var(--ease-luxe);
+        }
+
+        .rx-photo-box {
+            position: relative;
+            height: 245px;
+            overflow: hidden;
+        }
+
+        .rx-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s var(--ease-luxe);
+        }
+
+        .concern-prescription-card:hover .rx-photo-box img {
+            transform: scale(1.05);
+        }
+
+        .rx-photo-box::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 35%, rgba(18, 17, 28, 0.96) 100%);
+        }
+
+        .rx-badge-top {
+            position: absolute;
+            top: 16px;
+            left: 18px;
+            z-index: 2;
+            background: rgba(14, 13, 21, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(229, 204, 148, 0.4);
+            color: var(--champagne-soft);
+            font-size: 0.6rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 5px 12px;
+        }
+
+        .rx-body-content {
+            padding: 6px 32px 34px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .rx-concern-label {
+            font-size: 0.64rem;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--champagne-soft);
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .rx-protocol-title {
+            font-family: var(--font-editorial);
+            font-size: 2.15rem;
+            font-weight: 400;
+            line-height: 1.12;
+            color: #FFFFFF;
+            margin-bottom: 12px;
+        }
+
+        .rx-protocol-desc {
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.76);
+            line-height: 1.75;
+            margin-bottom: 22px;
+        }
+
+        .rx-specs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            padding: 16px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            margin-bottom: 22px;
+        }
+
+        .rx-spec-item small {
+            display: block;
+            font-size: 0.6rem;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 3px;
+        }
+
+        .rx-spec-item strong {
+            font-size: 0.86rem;
+            color: var(--champagne-soft);
+            font-weight: 600;
+        }
+
+        /* ==================== REVIEWS, DOCTORS & DEVICE LOGOS ==================== */
+        .reviews-3-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .rev-card {
+            background: var(--alabaster-card);
+            border: 1px solid var(--hairline-light);
+            padding: 28px;
+            box-shadow: var(--shadow-couture);
+        }
+
+        .doc-4-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 36px;
+        }
+
+        .doc-bianca-card {
+            background: var(--alabaster-card);
+            border: 1px solid var(--hairline-light);
+            text-align: center;
+            padding-bottom: 22px;
+            cursor: pointer;
+            transition: all 0.35s var(--ease-luxe);
+        }
+
+        .doc-bianca-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-couture);
+            border-color: var(--champagne-gold);
+        }
+
+        .doc-bianca-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            object-position: top;
+            margin-bottom: 16px;
+        }
+
+        .brands-strip {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 36px;
+            flex-wrap: wrap;
+            padding: 50px 0;
+            border-top: 1px solid var(--hairline-light);
+            border-bottom: 1px solid var(--hairline-light);
+            margin-top: 72px;
+            color: var(--ink-muted);
+            font-family: var(--font-editorial);
+            font-size: 1.4rem;
+            letter-spacing: 2.5px;
+        }
+
+        /* ==================== OFFERS, BLOG & FAQ ACCORDION ==================== */
+        .offers-4-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .offer-tile {
+            position: relative;
+            height: 240px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .offer-tile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s var(--ease-luxe);
+        }
+
+        .offer-tile:hover img {
+            transform: scale(1.07);
+        }
+
+        .offer-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(14, 13, 21, 0.9) 0%, transparent 65%);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            color: #FFFFFF;
+        }
+
+        .faq-list {
+            max-width: 880px;
+            margin: 0 auto;
+            display: grid;
+            gap: 12px;
+        }
+
+        .faq-item {
+            background: var(--alabaster-card);
+            border: 1px solid var(--hairline-light);
+        }
+
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 20px 26px;
+            text-align: left;
+            font-family: var(--font-sans);
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .faq-a {
+            display: none;
+            padding: 14px 26px 20px;
+            font-size: 0.84rem;
+            color: var(--ink-secondary);
+            border-top: 1px dashed var(--hairline-light);
+        }
+
+        /* ==================== LOCATION & INSIDE THE CLINIC + BOOKING ==================== */
+        .loc-2-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .loc-card {
+            background: var(--alabaster-card);
+            border: 1px solid var(--hairline-light);
+            padding: 26px;
+            text-align: center;
+            box-shadow: var(--shadow-couture);
+        }
+
+        .loc-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .inside-strip {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 14px;
+            margin-top: 24px;
+        }
+
+        .inside-strip img {
+            width: 100%;
+            height: 165px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: all 0.35s var(--ease-luxe);
+        }
+
+        .inside-strip img:hover {
+            transform: scale(1.03);
+            opacity: 0.9;
+        }
+
+        .booking-dark-box {
+            background: var(--noir-velvet);
+            color: #FFFFFF;
+            padding: 60px;
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            border: 1px solid rgba(201, 165, 92, 0.25);
+        }
+
+        .input-bianca {
+            width: 100%;
+            height: 48px;
+            padding: 0 16px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: #FFFFFF;
+            font-family: var(--font-sans);
+            font-size: 0.84rem;
+            transition: border-color 0.25s;
+        }
+
+        .input-bianca:focus {
+            outline: none;
+            border-color: var(--champagne-gold);
+        }
+
+        .input-bianca option {
+            color: var(--noir-obsidian);
+        }
+
+        .input-bianca::placeholder {
+            color: rgba(255, 255, 255, 0.55);
+        }
+
+        footer {
+            background: var(--noir-obsidian);
+            color: rgba(255, 255, 255, 0.68);
+            padding: 60px 0 36px;
+            font-size: 0.82rem;
+            border-top: 1px solid var(--hairline-dark);
+        }
+
+        .modal-bianca {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(14, 13, 21, 0.88);
+            backdrop-filter: blur(10px);
+            z-index: 2500;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-box-b {
+            background: #FFFFFF;
+            width: 100%;
+            max-width: 680px;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 36px 80px rgba(0, 0, 0, 0.6);
+        }
+
+        .close-b {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 38px;
+            height: 38px;
+            background: var(--noir-velvet);
+            color: var(--champagne-soft);
+            border: 1px solid rgba(201, 165, 92, 0.4);
+            font-size: 1.1rem;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .wa-bianca-fab {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25D366;
+            color: #FFFFFF;
+            font-size: 1.65rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 14px 32px rgba(37, 211, 102, 0.38);
+            z-index: 1800;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .wa-bianca-fab:hover {
+            transform: scale(1.08);
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s var(--ease-luxe), transform 0.8s var(--ease-luxe);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 1024px) {
+            .nav-items {
+                display: none;
+            }
+
+            .why-top-grid,
+            .loc-2-grid,
+            .booking-dark-box,
+            .concern-split-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .popular-4-grid,
+            .pillars-4-grid,
+            .doc-4-grid,
+            .offers-4-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .case-grid-3,
+            .reviews-3-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .recommend-2x2 {
+                grid-template-columns: 1fr;
+            }
+
+            .inside-strip {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .nav-bar {
+                padding: 0 20px;
+            }
+
+            .stats-3-grid,
+            .popular-4-grid,
+            .pillars-4-grid,
+            .doc-4-grid,
+            .offers-4-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-dark-box {
+                padding: 36px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Haute Couture Sticky Header with Full-Width Mega Menus -->
+    <header id="coutureHeader">
+        <div class="nav-bar">
+            <a href="#" class="brand-mark">
+                <span class="brand-monogram" id="navBrandMonogram">Z</span>
+                <span class="brand-title-wrap">
+                    <strong id="navBrandMark">ZAFIRA</strong>
+                    <small>Aesthetic Clinic &amp; Hair Sanctuary</small>
+                </span>
+            </a>
+
+            <ul class="nav-items">
+                <li class="nav-item">
+                    <span class="nav-trigger">ABOUT CLINIC <i class="fas fa-chevron-down"
+                            style="font-size: 0.58rem;"></i></span>
+                    <div class="mega-panel">
+                        <div class="container">
+                            <div class="mega-col-title">ABOUT ZAFIRA AESTHETIC CLINIC</div>
+                            <div class="mega-links-3col">
+                                <a href="#why-us">TENTANG KLINIK KAMI</a>
+                                <a href="#doctors">TIM DOKTER ZAFIRA</a>
+                                <a href="#why-us">STANDAR MEDIS &amp; BPOM</a>
+                                <a href="#case-gallery">GALERI BEFORE / AFTER</a>
+                                <a href="#blog">JURNAL KECANTIKAN</a>
+                                <a href="#reservation">RESERVASI KONSULTASI</a>
+                                <a href="#offers">PENAWARAN SPESIAL</a>
+                                <a href="#location">LOKASI &amp; JAM OPERASIONAL</a>
+                                <a href="#faq">FAQ PASIEN</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <span class="nav-trigger">POPULAR MENU <i class="fas fa-chevron-down"
+                            style="font-size: 0.58rem;"></i></span>
+                    <div class="mega-panel">
+                        <div class="container">
+                            <div class="mega-col-title">SIGNATURE TREATMENTS</div>
+                            <div class="mega-links-3col">
+                                <a href="#popular" onclick="openTreatPopup('Ultraformer MPT Lifting')">ULTRAFORMER MPT
+                                    LIFTING</a>
+                                <a href="#popular" onclick="openTreatPopup('Pico Laser Rejuvenation')">PICO LASER
+                                    REJUVENATION</a>
+                                <a href="#popular" onclick="openTreatPopup('DNA Salmon Skin Booster')">DNA SALMON SKIN
+                                    BOOSTER</a>
+                                <a href="#popular" onclick="openTreatPopup('Japanese Head & Hair Spa')">JAPANESE HEAD
+                                    &amp; HAIR SPA</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <span class="nav-trigger">CONCERN <i class="fas fa-chevron-down"
+                            style="font-size: 0.58rem;"></i></span>
+                    <div class="mega-panel">
+                        <div class="container mega-grid-layout">
+                            <div class="mega-side-tabs">
+                                <span>Skin <i class="fas fa-play" style="font-size: 0.55rem;"></i></span>
+                                <span>Face <i class="fas fa-play" style="font-size: 0.55rem;"></i></span>
+                                <span>Hair &amp; Body <i class="fas fa-play" style="font-size: 0.55rem;"></i></span>
+                            </div>
+                            <div>
+                                <div class="mega-col-title">SOLUSI KELUHAN KULIT, WAJAH &amp; RAMBUT</div>
+                                <div class="mega-links-3col">
+                                    <a href="#concern">GLASS SKIN</a>
+                                    <a href="#concern">DULL SKIN</a>
+                                    <a href="#concern">MELASMA &amp; HYPERPIGMENTATION</a>
+                                    <a href="#concern">CLOGGED PORES</a>
+                                    <a href="#concern">ACNE &amp; SURGICAL SCARS</a>
+                                    <a href="#concern">DOUBLE CHIN &amp; NECK SAGGING</a>
+                                    <a href="#concern">FINE LINES &amp; WRINKLES</a>
+                                    <a href="#concern">HAIR LOSS &amp; SCALP DETOX</a>
+                                    <a href="#concern">SENSITIVE SKIN BARRIER</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <span class="nav-trigger">NON-SURGICAL <i class="fas fa-chevron-down"
+                            style="font-size: 0.58rem;"></i></span>
+                    <div class="mega-panel">
+                        <div class="container mega-grid-layout">
+                            <div class="mega-side-tabs">
+                                <span>Skin Rejuvenation <i class="fas fa-play" style="font-size: 0.55rem;"></i></span>
+                                <span>Injections &amp; Booster <i class="fas fa-play"
+                                        style="font-size: 0.55rem;"></i></span>
+                                <span>Hair &amp; Scalp Spa <i class="fas fa-play"
+                                        style="font-size: 0.55rem;"></i></span>
+                            </div>
+                            <div>
+                                <div class="mega-col-title">PROSEDUR NON-BEDAH ZAFIRA</div>
+                                <div class="mega-links-3col">
+                                    <a href="#popular">ULTRAFORMER MPT HIFU</a>
+                                    <a href="#popular">PICO LASER TONING</a>
+                                    <a href="#popular">HYDRAFACIAL® MEDICAL</a>
+                                    <a href="#popular">REJURAN® DNA SALMON</a>
+                                    <a href="#popular">CHEMICAL PEELS</a>
+                                    <a href="#popular">DERMAPEN® MICRONEEDLING</a>
+                                    <a href="#popular">BOTOX® CONTOURING</a>
+                                    <a href="#popular">HYALURONIC FILLERS</a>
+                                    <a href="#popular">JAPANESE HAIR SPA (LANTAI 2)</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <span class="nav-trigger">LONGEVITY &amp; DRIPS <i class="fas fa-chevron-down"
+                            style="font-size: 0.58rem;"></i></span>
+                    <div class="mega-panel">
+                        <div class="container">
+                            <div class="mega-col-title">REGENERATIVE &amp; IV DRIP THERAPY</div>
+                            <div class="mega-links-3col">
+                                <a href="#popular">HIGH-DOSE GLUTATHIONE DRIP</a>
+                                <a href="#popular">HIGH-DOSE VITAMIN C INFUSION</a>
+                                <a href="#popular">NAD+ ANTI-AGING DRIP</a>
+                                <a href="#popular">SIGNATURE BEAUTY DRIP</a>
+                                <a href="#popular">PEPTIDE THERAPY</a>
+                                <a href="#popular">EXOSOME SKIN REGENERATION</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item"><a href="#location" class="nav-trigger">LOCATION</a></li>
+            </ul>
+
+            <a href="#reservation" class="btn-book-nav">BOOK<br>NOW</a>
+        </div>
+    </header>
+
+    <!-- Fullscreen Luxury Video Hero -->
+    <section class="hero-couture">
+        <video id="heroClinicVideo" autoplay muted loop playsinline poster="Non-Surgical.jpg">
+            <source src="./clinic-hero.mp4" type="video/mp4">
+            <source src="https://videos.pexels.com/video-files/5069445/5069445-hd_1920_1080_25fps.mp4" type="video/mp4">
+            <source src="https://videos.pexels.com/video-files/3753702/3753702-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+
+        <button type="button" class="audio-btn-hero" onclick="toggleHeroAudio(this)" title="Suara Video">
+            <i class="fas fa-volume-xmark"></i>
+        </button>
+
+        <div class="hero-center-box">
+            <div class="hero-sub-loc" id="heroSubLoc">ZAFIRA AESTHETIC CLINIC • DERMATOLOGY &amp; HAIR SANCTUARY</div>
+            <h1 class="hero-serif-main">
+                The Art of Beauty,
+                <span>The Science of Aesthetic Longevity</span>
+            </h1>
+            <div class="hero-btn-pair">
+                <a href="#reservation" class="btn-gold-rect">BOOK NOW &rarr;</a>
+                <a href="#why-us" class="btn-ghost-rect">ABOUT CLINIC &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 Floating Architectural Stats Boxes -->
+    <div class="container stats-bar-wrap reveal">
+        <div class="stats-3-grid">
+            <div class="stat-cell">
+                <strong>+15,400</strong>
+                <span>VERIFIED PATIENTS</span>
+            </div>
+            <div class="stat-cell">
+                <strong>+32</strong>
+                <span>MEDICAL PROTOCOLS</span>
+            </div>
+            <div class="stat-cell">
+                <strong>100% BPOM</strong>
+                <span>CERTIFIED SKINCARE</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clinical Cases: Interactive Before & After Case Gallery -->
+    <section class="section-pad reveal" id="case-gallery" style="padding-top: 24px;">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">CLINICAL CASES • BEFORE &amp; AFTER</span>
+                <h2 class="heading-editorial">Clinical <em>Case Gallery</em></h2>
+                <p style="font-size: 0.88rem; color: var(--ink-secondary);">
+                    Geser pengukur pada masing-masing kartu untuk melihat hasil perawatan non-bedah dan dermatologi
+                    medis dari Zafira Aesthetic Clinic. Hasil dapat bervariasi sesuai kondisi kulit masing-masing pasien.
+                </p>
+            </div>
+
+            <div class="case-grid-3">
+                <!-- Kartu 1 -->
+                <div class="case-card">
+                    <div class="ba-interactive-frame">
+                        <img src="How Ultraformer MPT Lifts Jawline Without Downtime.jpg" alt="After V-Line Lifting">
+                        <div class="ba-before-clip" id="caseClip1">
+                            <img src="How Ultraformer MPT Lifts Jawline Without Downtime.png" alt="Before V-Line Lifting"
+                                style="filter: contrast(0.84) brightness(0.84) saturate(0.75) blur(0.4px);">
+                        </div>
+                        <span class="ba-tag-mini" style="left: 12px;">BEFORE</span>
+                        <span class="ba-tag-mini" style="right: 12px;">AFTER</span>
+                    </div>
+                    <div class="ba-range-bar">
+                        <input type="range" min="10" max="90" value="50"
+                            oninput="document.getElementById('caseClip1').style.width=this.value+'%'">
+                    </div>
+                    <div class="case-info" onclick="openTreatPopup('Ultraformer MPT Full Face Lifting')">
+                        <strong>ULTRAFORMER MPT V-LINE &amp; DOUBLE CHIN LIFTING</strong>
+                        <span>NON-SURGICAL • 1X SESSION &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Kartu 2 -->
+                <div class="case-card">
+                    <div class="ba-interactive-frame">
+                        <img src="Treating Stubborn Melasma with Pico Laser Toning.jpg" alt="After Pico Laser">
+                        <div class="ba-before-clip" id="caseClip2">
+                            <img src="Treating Stubborn Melasma with Pico Laser Toning.jpg" alt="Before Pico Laser"
+                                style="filter: contrast(0.88) brightness(0.82) sepia(0.24);">
+                        </div>
+                        <span class="ba-tag-mini" style="left: 12px;">BEFORE</span>
+                        <span class="ba-tag-mini" style="right: 12px;">AFTER</span>
+                    </div>
+                    <div class="ba-range-bar">
+                        <input type="range" min="10" max="90" value="50"
+                            oninput="document.getElementById('caseClip2').style.width=this.value+'%'">
+                    </div>
+                    <div class="case-info" onclick="openTreatPopup('Pico Laser Rejuvenation')">
+                        <strong>PICO LASER MELASMA &amp; GLASS SKIN TONING</strong>
+                        <span>NON-SURGICAL • DERMATOLOGY &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Kartu 3 -->
+                <div class="case-card">
+                    <div class="ba-interactive-frame">
+                        <img src="Chemical Peels to Remove Scars.jpg" alt="After Rejuran DNA Salmon">
+                        <div class="ba-before-clip" id="caseClip3">
+                            <img src="Chemical Peels to Remove Scars.jpg" alt="Before Rejuran DNA Salmon"
+                                style="filter: contrast(0.85) brightness(0.85) saturate(0.7) sepia(0.15);">
+                        </div>
+                        <span class="ba-tag-mini" style="left: 12px;">BEFORE</span>
+                        <span class="ba-tag-mini" style="right: 12px;">AFTER</span>
+                    </div>
+                    <div class="ba-range-bar">
+                        <input type="range" min="10" max="90" value="50"
+                            oninput="document.getElementById('caseClip3').style.width=this.value+'%'">
+                    </div>
+                    <div class="case-info" onclick="openTreatPopup('DNA Salmon Skin Booster')">
+                        <strong>REJURAN DNA SALMON + ACNE SCAR RECOVERY</strong>
+                        <span>SKIN BOOSTER • REGENERATIVE &rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Treatments (01 - 04 Numbered Cards) + 4 Recommend Category Boxes -->
+    <section class="section-pad reveal" id="popular" style="padding-top: 20px;">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">SIGNATURE MEDICAL MENU</span>
+                <h2 class="heading-editorial">Most requested <em>this season</em></h2>
+                <p style="font-size: 0.88rem; color: var(--ink-secondary);">
+                    Protokol klinis unggulan di Zafira Aesthetic Clinic dengan perangkat medis tersertifikasi
+                    internasional untuk hasil lifting, pencerahan, dan regenerasi kulit yang presisi.
+                </p>
+            </div>
+
+            <div class="pop-filter-bar">
+                <button type="button" class="pop-filter-btn active" onclick="filterPopularCards('ALL', this)">ALL
+                    PROTOCOLS</button>
+                <button type="button" class="pop-filter-btn" onclick="filterPopularCards('LIFTING', this)">LIFTING &amp;
+                    CONTOUR</button>
+                <button type="button" class="pop-filter-btn" onclick="filterPopularCards('LASER', this)">LASER &amp;
+                    PIGMENT</button>
+                <button type="button" class="pop-filter-btn" onclick="filterPopularCards('BOOSTER', this)">SKIN
+                    BOOSTER</button>
+                <button type="button" class="pop-filter-btn" onclick="filterPopularCards('HAIR', this)">FLOOR 2 HAIR
+                    SPA</button>
+            </div>
+
+            <div class="popular-4-grid" id="popularCardsGrid">
+                <!-- 01: Ultraformer MPT -->
+                <div class="pop-num-card" data-pop-cat="LIFTING">
+                    <div class="pop-card-header">
+                        <span class="pop-num-badge">01</span>
+                        <span class="pop-meta-pill">45 MIN • NO DOWNTIME</span>
+                    </div>
+                    <div class="pop-img-frame" onclick="openTreatPopup('Ultraformer MPT Lifting')">
+                        <img src="ULTRAFORMER MPT.jpg" alt="Ultraformer MPT">
+                        <span class="pop-img-tag">HIFU SMAS LIFTING</span>
+                    </div>
+                    <span class="pop-cat-label">LIFTING &amp; CONTOUR</span>
+                    <h3 style="cursor: pointer;" onclick="openTreatPopup('Ultraformer MPT Lifting')">ULTRAFORMER MPT
+                    </h3>
+                    <p>Pengencangan pipi, garis rahang V-shape, dan double chin tanpa bedah dengan teknologi
+                        Micro-Pulsed Ultrasound generasi terbaru.</p>
+                    <div class="pop-footer-row">
+                        <div class="pop-price-info">
+                            <small>Starting From</small>
+                            <strong>Rp 3.500.000</strong>
+                        </div>
+                        <button type="button" class="pop-btn-mini"
+                            onclick="selectReservationTreat('Ultraformer MPT Full Face Lifting')">Book &rarr;</button>
+                    </div>
+                </div>
+
+                <!-- 02: Pico Laser Glow -->
+                <div class="pop-num-card" data-pop-cat="LASER">
+                    <div class="pop-card-header">
+                        <span class="pop-num-badge">02</span>
+                        <span class="pop-meta-pill">30 MIN • GLASS SKIN</span>
+                    </div>
+                    <div class="pop-img-frame" onclick="openTreatPopup('Pico Laser Rejuvenation')">
+                        <img src="PICO LASER GLOW.jpg" alt="Pico Laser Glow">
+                        <span class="pop-img-tag">PICOSECOND LASER</span>
+                    </div>
+                    <span class="pop-cat-label">LASER &amp; PIGMENT</span>
+                    <h3 style="cursor: pointer;" onclick="openTreatPopup('Pico Laser Rejuvenation')">PICO LASER GLOW
+                    </h3>
+                    <p>Memecah pigmen flek hitam membandel, melasma, dan bekas jerawat sekaligus mengecilkan pori-pori
+                        untuk kulit cerah bening.</p>
+                    <div class="pop-footer-row">
+                        <div class="pop-price-info">
+                            <small>Starting From</small>
+                            <strong>Rp 1.250.000</strong>
+                        </div>
+                        <button type="button" class="pop-btn-mini"
+                            onclick="selectReservationTreat('Pico Laser Melasma & Glow')">Book &rarr;</button>
+                    </div>
+                </div>
+
+                <!-- 03: DNA Salmon Booster -->
+                <div class="pop-num-card" data-pop-cat="BOOSTER">
+                    <div class="pop-card-header">
+                        <span class="pop-num-badge">03</span>
+                        <span class="pop-meta-pill">40 MIN • CELL REPAIR</span>
+                    </div>
+                    <div class="pop-img-frame" onclick="openTreatPopup('DNA Salmon Skin Booster')">
+                        <img src="DNA SALMON BOOSTER.jpg" alt="DNA Salmon Booster">
+                        <span class="pop-img-tag">POLYNUCLEOTIDE 2%</span>
+                    </div>
+                    <span class="pop-cat-label">INJECTIONS &amp; BOOSTER</span>
+                    <h3 style="cursor: pointer;" onclick="openTreatPopup('DNA Salmon Skin Booster')">DNA SALMON BOOSTER
+                    </h3>
+                    <p>Nutrisi polinukleotida murni untuk memperbaiki skin barrier rusak, menghidrasi kulit kering, dan
+                        menyamarkan kerutan halus.</p>
+                    <div class="pop-footer-row">
+                        <div class="pop-price-info">
+                            <small>Starting From</small>
+                            <strong>Rp 1.850.000</strong>
+                        </div>
+                        <button type="button" class="pop-btn-mini"
+                            onclick="selectReservationTreat('Rejuran DNA Salmon Skin Booster')">Book &rarr;</button>
+                    </div>
+                </div>
+
+                <!-- 04: Japanese Hair & Scalp Spa -->
+                <div class="pop-num-card" data-pop-cat="HAIR">
+                    <div class="pop-card-header">
+                        <span class="pop-num-badge">04</span>
+                        <span class="pop-meta-pill">75 MIN • PRIVATE SUITE</span>
+                    </div>
+                    <div class="pop-img-frame" onclick="openTreatPopup('Japanese Head & Hair Spa')">
+                        <img src="HAIR & SCALP SPA.jpg" alt="Japanese Hair & Scalp Spa">
+                        <span class="pop-img-tag">NANO-MIST DETOX</span>
+                    </div>
+                    <span class="pop-cat-label">FLOOR 2 SANCTUARY</span>
+                    <h3 style="cursor: pointer;" onclick="openTreatPopup('Japanese Head & Hair Spa')">HAIR &amp; SCALP
+                        SPA</h3>
+                    <p>Terapi detoksifikasi kulit kepala dengan mikroskop analisa folikel, nano-mist steam hangat, dan
+                        pijat akupresur anti-rontok.</p>
+                    <div class="pop-footer-row">
+                        <div class="pop-price-info">
+                            <small>Starting From</small>
+                            <strong>Rp 450.000</strong>
+                        </div>
+                        <button type="button" class="pop-btn-mini"
+                            onclick="selectReservationTreat('Japanese Head & Hair Spa (Lantai 2)')">Book &rarr;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Recommend Category Boxes -->
+            <div class="recommend-2x2">
+                <!-- Box 1: Lifting & Contour -->
+                <div class="rec-box">
+                    <div class="rec-banner">
+                        <div class="rec-banner-bg" style="background-image: url('Lifting & Contour.jpg');"></div>
+                        <div class="rec-banner-content">
+                            <span>CURATED PROTOCOL • 01</span>
+                            <h3>Lifting &amp; Contour</h3>
+                            <p>Sculpting garis rahang V-line &amp; kekencangan struktur wajah tanpa bedah.</p>
+                        </div>
+                    </div>
+                    <ul class="rec-links-list">
+                        <li>
+                            <a href="#reservation"
+                                onclick="selectReservationTreat('Ultraformer MPT Full Face Lifting')">
+                                <span class="rec-item-left">ULTRAFORMER MPT FULL FACE <span class="rec-mini-tag">BEST
+                                        SELLER</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Double Chin & Jawline Tightening')">
+                                <span class="rec-item-left">DOUBLE CHIN &amp; JAWLINE TIGHTENING</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Botox Masseter & Wrinkle Relaxer')">
+                                <span class="rec-item-left">BOTOX® CONTOURING <span
+                                        class="rec-mini-tag">SLIMMING</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Hyaluronic Dermal Fillers')">
+                                <span class="rec-item-left">HYALURONIC DERMAL FILLERS</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Box 2: Non-Surgical -->
+                <div class="rec-box">
+                    <div class="rec-banner">
+                        <div class="rec-banner-bg" style="background-image: url('Non-Surgical.jpg');"></div>
+                        <div class="rec-banner-content">
+                            <span>CURATED PROTOCOL • 02</span>
+                            <h3>Non-Surgical</h3>
+                            <p>Peremajaan tekstur kulit, pori-pori halus &amp; pencerahan pigmen presisi.</p>
+                        </div>
+                    </div>
+                    <ul class="rec-links-list">
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Pico Laser Melasma & Glow')">
+                                <span class="rec-item-left">PICO LASER TONING <span class="rec-mini-tag">GLASS
+                                        SKIN</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('HydraFacial Medical Cleansing')">
+                                <span class="rec-item-left">HYDRAFACIAL® MEDICAL</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Medical Chemical Peeling')">
+                                <span class="rec-item-left">MEDICAL CHEMICAL PEELS</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Acne Scar Subcision & Laser')">
+                                <span class="rec-item-left">ACNE SCAR &amp; PORE LASER</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Box 3: Hair & Scalp Spa -->
+                <div class="rec-box">
+                    <div class="rec-banner">
+                        <div class="rec-banner-bg"
+                            style="background-image: url('Japanese Head Spa & Scalp Detox.jpg');"></div>
+                        <div class="rec-banner-content">
+                            <span>CURATED PROTOCOL • 03</span>
+                            <h3>Hair &amp; Scalp Spa</h3>
+                            <p>Sanctuary privat Lantai 2 untuk detoksifikasi folikel &amp; terapi akar rambut.</p>
+                        </div>
+                    </div>
+                    <ul class="rec-links-list">
+                        <li>
+                            <a href="#reservation"
+                                onclick="selectReservationTreat('Japanese Head & Hair Spa (Lantai 2)')">
+                                <span class="rec-item-left">JAPANESE HEAD &amp; HAIR SPA <span
+                                        class="rec-mini-tag">FLOOR 2</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Scalp Detox & Nano-Mist Therapy')">
+                                <span class="rec-item-left">SCALP DETOX &amp; NANO-MIST THERAPY</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Hair Growth Mesotherapy')">
+                                <span class="rec-item-left">HAIR GROWTH MESOTHERAPY <span
+                                        class="rec-mini-tag">ANTI-FALL</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Box 4: Longevity Program -->
+                <div class="rec-box">
+                    <div class="rec-banner">
+                        <div class="rec-banner-bg" style="background-image: url('Longevity Program.jpg');"></div>
+                        <div class="rec-banner-content">
+                            <span>CURATED PROTOCOL • 04</span>
+                            <h3>Longevity Program</h3>
+                            <p>Regenerasi seluler mendalam &amp; infusi nutrisi kulit untuk awet muda.</p>
+                        </div>
+                    </div>
+                    <ul class="rec-links-list">
+                        <li>
+                            <a href="#reservation"
+                                onclick="selectReservationTreat('Signature Beauty & Glutathione IV Drip')">
+                                <span class="rec-item-left">SIGNATURE BEAUTY IV DRIPS <span
+                                        class="rec-mini-tag">RADIANCE</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Rejuran DNA Salmon Skin Booster')">
+                                <span class="rec-item-left">REJURAN® DNA SALMON BOOSTER</span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#reservation" onclick="selectReservationTreat('Exosome Cellular Skin Therapy')">
+                                <span class="rec-item-left">EXOSOME CELLULAR REGENERATION <span
+                                        class="rec-mini-tag">PREMIUM</span></span>
+                                <span class="rec-arrow-icon">&rarr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section + Layered Editorial Visuals & 4 Architectural Pillars -->
+    <section class="why-section reveal" id="why-us">
+        <div class="container">
+            <div class="why-top-grid">
+                <div>
+                    <span class="kicker-gold">PHILOSOPHY &amp; CLINICAL EXCELLENCE</span>
+                    <h2 class="heading-editorial" id="whyBrandHeading" style="font-size: 3.4rem; margin-bottom: 18px;">
+                        Why <em>Zafira Aesthetic Clinic?</em>
+                    </h2>
+                    <p style="font-size: 0.94rem; color: var(--ink-secondary); line-height: 1.85;">
+                        <strong>Zafira Aesthetic Clinic</strong> hadir sebagai destinasi dermatologi estetika dan hair
+                        sanctuary modern yang memadukan presisi teknologi medis non-bedah dengan ketenangan ruang
+                        perawatan privat. Setiap protokol tindakan dan peresepan skincare BPOM kami dirancang secara
+                        personal oleh dokter tersertifikasi agar kulit tetap sehat, kencang, dan bercahaya alami dalam
+                        jangka panjang.
+                    </p>
+
+                    <div class="why-quote-box">
+                        “Keindahan sejati lahir dari kulit yang sehat secara seluler—dirawat dengan ketelitian medis,
+                        kenyamanan privat, dan hasil yang tetap tampak natural.”
+                    </div>
+
+                    <div class="why-signature-row">
+                        <div>
+                            <div class="why-sig-name">dr. Zafira Azzahra, Sp.DVE, Dipl. AAAM</div>
+                            <div class="why-sig-role">Founder &amp; Head Dermatologist • Zafira Aesthetic Clinic</div>
+                        </div>
+                        <div class="why-cert-badges">
+                            <span class="why-cert-pill">FDA &amp; KFDA Devices</span>
+                            <span class="why-cert-pill">100% BPOM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layered Luxury Clinic & Aesthetic Portrait Collage -->
+                <div class="why-visual-collage">
+                    <img class="why-main-photo" src="First Visit Skin Analysis + HydraFacial.jpg"
+                        alt="Zafira Aesthetic Clinic Treatment Suite">
+                    <img class="why-inset-photo" src="DNA Salmon Skin Booster.jpg"
+                        alt="Cellular Skincare Precision Zafira">
+                    <div class="why-floating-crest">
+                        <strong>A+</strong>
+                        <span>Zafira Sanctuary</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pillars-4-grid" id="kineticPillars">
+                <div class="pillar-navy-card" onclick="openTreatPopup('3D Skin Analysis & Medical Consultation')">
+                    <span class="pillar-watermark">I</span>
+                    <div class="pillar-top-bar">
+                        <span class="pillar-roman">I.</span>
+                        <span class="pillar-icon-ring"><i class="fas fa-user-doctor"></i></span>
+                    </div>
+                    <strong>Expert Care</strong>
+                    <p>Ditangani langsung oleh jajaran dokter estetika dan dermatologi tersertifikasi dengan analisa
+                        kulit mendalam.</p>
+                    <div class="pillar-metric-tag">
+                        <i class="fas fa-diamond"></i> 100% Doctor-Led Protocol
+                    </div>
+                </div>
+
+                <div class="pillar-navy-card" onclick="openTreatPopup('Floor 2 Private Sanctuary & Hair Spa')">
+                    <span class="pillar-watermark">II</span>
+                    <div class="pillar-top-bar">
+                        <span class="pillar-roman">II.</span>
+                        <span class="pillar-icon-ring"><i class="fas fa-spa"></i></span>
+                    </div>
+                    <strong>Private Hospitality</strong>
+                    <p>Ruang tindakan privat yang tenang serta lantai khusus Muslimah &amp; Japanese Hair Spa di
+                        Lantai 2.</p>
+                    <div class="pillar-metric-tag">
+                        <i class="fas fa-diamond"></i> 2-Floor VIP Sanctuary
+                    </div>
+                </div>
+
+                <div class="pillar-navy-card" onclick="openTreatPopup('Ultraformer MPT & Pico Laser Technology')">
+                    <span class="pillar-watermark">III</span>
+                    <div class="pillar-top-bar">
+                        <span class="pillar-roman">III.</span>
+                        <span class="pillar-icon-ring"><i class="fas fa-wand-magic-sparkles"></i></span>
+                    </div>
+                    <strong>Gold-Standard Tech</strong>
+                    <p>Menggunakan perangkat medis original seperti Ultraformer MPT &amp; Pico Laser untuk hasil optimal
+                        tanpa downtime.</p>
+                    <div class="pillar-metric-tag">
+                        <i class="fas fa-diamond"></i> FDA &amp; KFDA Approved
+                    </div>
+                </div>
+
+                <div class="pillar-navy-card" onclick="openTreatPopup('Bespoke BPOM Skincare Prescription')">
+                    <span class="pillar-watermark">IV</span>
+                    <div class="pillar-top-bar">
+                        <span class="pillar-roman">IV.</span>
+                        <span class="pillar-icon-ring"><i class="fas fa-shield-halved"></i></span>
+                    </div>
+                    <strong>Refined Simplicity</strong>
+                    <p>Transparansi medis penuh—kami hanya merekomendasikan perawatan dan rangkaian BPOM yang sesuai
+                        kebutuhan kulit Anda.</p>
+                    <div class="pillar-metric-tag">
+                        <i class="fas fa-diamond"></i> Personalized &amp; Transparent
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bespoke Find by Concern (Interactive Diagnostic Split) -->
+    <section class="concern-wrap reveal" id="concern">
+        <div class="container concern-split-layout">
+            <div>
+                <span class="kicker-gold" style="color: var(--champagne-soft);">BESPOKE DIAGNOSTIC CONCIERGE</span>
+                <h2 class="heading-editorial" style="color: #FFFFFF; font-size: 3.3rem; margin-bottom: 14px;">
+                    Find by <em>Concern</em>
+                </h2>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.74); margin-bottom: 24px; max-width: 560px;">
+                    Pilih kondisi kulit wajah, kontur, atau rambut yang ingin Anda atasi untuk melihat rekomendasi
+                    protokol klinis langsung dari dokter Zafira Aesthetic Clinic.
+                </p>
+
+                <div class="concern-search-bar">
+                    <i class="fas fa-magnifying-glass"></i>
+                    <input type="text" id="concernSearchInput"
+                        placeholder="Cari keluhan (contoh: melasma, double chin, pori, rontok)..."
+                        oninput="filterConcernSearch(this.value)">
+                </div>
+
+                <div class="concern-tabs-row">
+                    <button type="button" class="c-tab active" onclick="switchConcernTab('SKIN', this)">SKIN</button>
+                    <button type="button" class="c-tab" onclick="switchConcernTab('FACE', this)">FACE</button>
+                    <button type="button" class="c-tab" onclick="switchConcernTab('HAIR', this)">HAIR &amp; BODY</button>
+                </div>
+
+                <div class="concern-pills-cloud" id="concernCloudBox"></div>
+            </div>
+
+            <div class="concern-prescription-card" id="concernPrescriptionCard"></div>
+        </div>
+    </section>
+
+    <!-- Google Reviews, Doctors & Device Partners -->
+    <section class="section-pad reveal" id="doctors">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">PATIENT TESTIMONIALS</span>
+                <h2 class="heading-editorial">Trusted by <em>Zafira</em> Patients</h2>
+            </div>
+
+            <div class="reviews-3-grid">
+                <div class="rev-card">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+                        <div
+                            style="width: 40px; height: 40px; border-radius: 50%; background: var(--noir-velvet); color: var(--champagne-soft); display: flex; align-items: center; justify-content: center; font-weight: 600;">
+                            A</div>
+                        <div>
+                            <strong style="display: block; font-size: 0.88rem;">Anindita Maharani</strong>
+                            <span style="color: var(--champagne-deep); font-size: 0.76rem;">★★★★★ • Verified Patient</span>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.83rem; color: var(--ink-secondary);">
+                        "Klinik Zafira super bersih, tenang, dan dokternya menjelaskan kondisi kulit sangat detail tanpa
+                        memaksa beli paket. Hasil Ultraformer MPT langsung terasa kencang!"
+                    </p>
+                </div>
+
+                <div class="rev-card">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+                        <div
+                            style="width: 40px; height: 40px; border-radius: 50%; background: var(--champagne-gold); color: var(--noir-obsidian); display: flex; align-items: center; justify-content: center; font-weight: 700;">
+                            N</div>
+                        <div>
+                            <strong style="display: block; font-size: 0.88rem;">Nadia Kusumawardhani</strong>
+                            <span style="color: var(--champagne-deep); font-size: 0.76rem;">★★★★★ • Verified Patient</span>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.83rem; color: var(--ink-secondary);">
+                        "Suka banget sama Hair &amp; Scalp Spa di Lantai 2 Zafira! Rambut rontok berkurang drastis dan
+                        ruangannya privat khusus Muslimah sehingga sangat nyaman."
+                    </p>
+                </div>
+
+                <div class="rev-card">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+                        <div
+                            style="width: 40px; height: 40px; border-radius: 50%; background: var(--noir-elevated); color: var(--champagne-soft); display: flex; align-items: center; justify-content: center; font-weight: 600;">
+                            R</div>
+                        <div>
+                            <strong style="display: block; font-size: 0.88rem;">Rizky Pratama</strong>
+                            <span style="color: var(--champagne-deep); font-size: 0.76rem;">★★★★★ • Verified Patient</span>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.83rem; color: var(--ink-secondary);">
+                        "Pico Laser di Zafira Aesthetic Clinic ampuh banget buat bekas jerawat membandel. Reservasi
+                        lewat WhatsApp juga cepat dan terjadwal rapi tanpa antre."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Doctors Directory -->
+            <div style="margin-top: 90px;">
+                <span class="kicker-gold">ZAFIRA MEDICAL BOARD</span>
+                <h2 class="heading-editorial" style="font-size: 3.1rem;">Our <em>Doctors</em></h2>
+                <p style="max-width: 720px; font-size: 0.9rem; color: var(--ink-secondary); margin-top: 8px;">
+                    Setiap tindakan di Zafira Aesthetic Clinic ditangani langsung oleh tim dokter spesialis dan dokter
+                    estetika berpengalaman dengan pendekatan medis yang personal.
+                </p>
+
+                <div class="doc-4-grid">
+                    <div class="doc-bianca-card" onclick="selectReservationDoc('dr. Zafira Azzahra, Sp.DVE')">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=85"
+                            alt="dr. Zafira Azzahra, Sp.DVE">
+                        <strong style="display: block; font-size: 0.9rem; letter-spacing: 1.2px;">DR. ZAFIRA AZZAHRA,
+                            SP.DVE</strong>
+                        <span
+                            style="font-size: 0.65rem; letter-spacing: 2px; color: var(--champagne-deep); font-weight: 700;">FOUNDER
+                            &amp; HEAD DERMATOLOGIST</span>
+                    </div>
+
+                    <div class="doc-bianca-card" onclick="selectReservationDoc('dr. Bagas Prakoso, Dipl. AAAM')">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=85"
+                            alt="dr. Bagas Prakoso, Dipl. AAAM">
+                        <strong style="display: block; font-size: 0.9rem; letter-spacing: 1.2px;">DR. BAGAS PRAKOSO,
+                            DIPL. AAAM</strong>
+                        <span
+                            style="font-size: 0.65rem; letter-spacing: 2px; color: var(--champagne-deep); font-weight: 700;">AESTHETIC
+                            &amp; LASER SPECIALIST</span>
+                    </div>
+
+                    <div class="doc-bianca-card" onclick="selectReservationDoc('dr. Khairunnisa Salsabila')">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=500&q=85"
+                            alt="dr. Khairunnisa Salsabila">
+                        <strong style="display: block; font-size: 0.9rem; letter-spacing: 1.2px;">DR. KHAIRUNNISA
+                            SALSABILA</strong>
+                        <span
+                            style="font-size: 0.65rem; letter-spacing: 2px; color: var(--champagne-deep); font-weight: 700;">TRICHOLOGY
+                            &amp; SKIN BOOSTER</span>
+                    </div>
+
+                    <div class="doc-bianca-card" onclick="selectReservationDoc('dr. Aurelia Paramitha')">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=500&q=85"
+                            alt="dr. Aurelia Paramitha">
+                        <strong style="display: block; font-size: 0.9rem; letter-spacing: 1.2px;">DR. AURELIA
+                            PARAMITHA</strong>
+                        <span
+                            style="font-size: 0.65rem; letter-spacing: 2px; color: var(--champagne-deep); font-weight: 700;">ANTI-AGING
+                            &amp; LONGEVITY</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Medical Device Partners Strip -->
+            <div class="brands-strip">
+                <span>ULTRAFORMER MPT</span>
+                <span>•</span>
+                <span>PICOSURE®</span>
+                <span>•</span>
+                <span>HYDRAFACIAL®</span>
+                <span>•</span>
+                <span>REJURAN®</span>
+                <span>•</span>
+                <span>BOTOX VISTA</span>
+                <span>•</span>
+                <span>BPOM CERTIFIED</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers & Blog -->
+    <section class="section-pad reveal" id="offers" style="padding-top: 10px;">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">PRIVILEGE &amp; PROMO</span>
+                <h2 class="heading-editorial">Curated <em>Offers</em></h2>
+            </div>
+
+            <div class="offers-4-grid">
+                <div class="offer-tile" onclick="selectReservationTreat('First Visit Skin Analysis + HydraFacial')">
+                    <img src="First Visit Skin Analysis + HydraFacial.jpg"
+                        alt="First Visit Skin Analysis + HydraFacial">
+                    <div class="offer-overlay">
+                        <span style="font-size: 0.64rem; letter-spacing: 2px; color: var(--champagne-soft);">NEW
+                            PATIENT</span>
+                        <strong style="font-size: 0.94rem;">First Visit Skin Analysis + HydraFacial</strong>
+                    </div>
+                </div>
+                <div class="offer-tile" onclick="selectReservationTreat('Ultraformer MPT 400 Shots Special Rate')">
+                    <img src="Ultraformer MPT 400 Shots Special Rate.jpg"
+                        alt="Ultraformer MPT 400 Shots Special Rate">
+                    <div class="offer-overlay">
+                        <span style="font-size: 0.64rem; letter-spacing: 2px; color: var(--champagne-soft);">SIGNATURE
+                            LIFT</span>
+                        <strong style="font-size: 0.94rem;">Ultraformer MPT 400 Shots Special Rate</strong>
+                    </div>
+                </div>
+                <div class="offer-tile" onclick="selectReservationTreat('Pico Laser Toning + Rejuran Booster')">
+                    <img src="Pico Laser Toning + Rejuran Booster.jpg" alt="Pico Laser Toning + Rejuran Booster">
+                    <div class="offer-overlay">
+                        <span style="font-size: 0.64rem; letter-spacing: 2px; color: var(--champagne-soft);">GLASS
+                            SKIN DUO</span>
+                        <strong style="font-size: 0.94rem;">Pico Laser Toning + Rejuran Booster</strong>
+                    </div>
+                </div>
+                <div class="offer-tile" onclick="selectReservationTreat('Japanese Head Spa & Scalp Detox')">
+                    <img src="Japanese Head Spa & Scalp Detox.jpg" alt="Japanese Head Spa & Scalp Detox">
+                    <div class="offer-overlay">
+                        <span style="font-size: 0.64rem; letter-spacing: 2px; color: var(--champagne-soft);">HAIR
+                            SANCTUARY</span>
+                        <strong style="font-size: 0.94rem;">Japanese Head Spa &amp; Scalp Detox</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Section -->
+            <div id="blog" style="margin-top: 90px;">
+                <div class="center-title-block">
+                    <span class="kicker-gold">MEDICAL INSIGHTS</span>
+                    <h2 class="heading-editorial">Aesthetic <em>Journal</em></h2>
+                </div>
+
+                <div class="offers-4-grid">
+                    <div class="rec-box" style="cursor: pointer;"
+                        onclick="openArticle('Chemical Peels to Remove Scars: What to Expect')">
+                        <img src="Chemical Peels to Remove Scars.jpg" alt="Chemical Peels to Remove Scars"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <strong style="font-size: 0.9rem; color: var(--ink-primary);">Chemical Peels to Remove
+                                Scars: What to Expect</strong>
+                        </div>
+                    </div>
+                    <div class="rec-box" style="cursor: pointer;"
+                        onclick="openArticle('How Ultraformer MPT Lifts Jawline Without Downtime')">
+                        <img src="How Ultraformer MPT Lifts Jawline Without Downtime.png"
+                            alt="How Ultraformer MPT Lifts Jawline Without Downtime"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <strong style="font-size: 0.9rem; color: var(--ink-primary);">How Ultraformer MPT Lifts
+                                Jawline Without Downtime</strong>
+                        </div>
+                    </div>
+                    <div class="rec-box" style="cursor: pointer;"
+                        onclick="openArticle('Treating Stubborn Melasma with Pico Laser Toning')">
+                        <img src="Treating Stubborn Melasma with Pico Laser Toning.jpg"
+                            alt="Treating Stubborn Melasma with Pico Laser Toning"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <strong style="font-size: 0.9rem; color: var(--ink-primary);">Treating Stubborn Melasma with
+                                Pico Laser Toning</strong>
+                        </div>
+                    </div>
+                    <div class="rec-box" style="cursor: pointer;"
+                        onclick="openArticle('Japanese Head Spa: Scalp Detox & Hair Growth Guide')">
+                        <img src="Japanese Head Spa & Scalp Detox.jpg"
+                            alt="Japanese Head Spa: Scalp Detox & Hair Growth Guide"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <strong style="font-size: 0.9rem; color: var(--ink-primary);">Japanese Head Spa: Scalp Detox
+                                &amp; Hair Growth Guide</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section-pad reveal" id="faq" style="background: var(--sand-tint);">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">PATIENT GUIDE</span>
+                <h2 class="heading-editorial" style="font-size: 3.1rem;">Frequently Asked <em>Questions</em></h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                        <span>Apakah pasien baru wajib berkonsultasi dengan dokter Zafira terlebih dahulu?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-a">Ya, setiap pasien baru di Zafira Aesthetic Clinic akan menjalani sesi analisa
+                        kulit bersama dokter kami untuk memastikan protokol tindakan dan rangkaian skincare BPOM yang
+                        dipilih 100% aman dan sesuai dengan kondisi kulit Anda.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                        <span>Apakah perawatan Ultraformer MPT dan Pico Laser memiliki masa pemulihan (downtime)?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-a">Tidak ada downtime berat. Setelah tindakan Ultraformer MPT atau Pico Laser
+                        Toning, Anda dapat langsung kembali beraktivitas dan menggunakan riasan ringan dengan
+                        perlindungan sunscreen SPF 50+.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                        <span>Bagaimana cara melakukan reservasi jadwal perawatan tanpa antre?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-a">Anda dapat langsung mengisi formulir reservasi di bagian bawah halaman ini atau
+                        menekan tombol WhatsApp Concierge Zafira untuk mengamankan slot jam kunjungan Anda.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                        <span>Apakah tersedia ruang perawatan privat dan fasilitas khusus Muslimah?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-a">Tersedia. Seluruh ruang tindakan wajah maupun Lantai 2 Hair &amp; Scalp Spa
+                        Zafira dirancang tertutup dan privat untuk menjaga kenyamanan serta privasi setiap pasien.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location, Inside the Clinic Strip & Reservation Form -->
+    <section class="section-pad reveal" id="location">
+        <div class="container">
+            <div class="center-title-block">
+                <span class="kicker-gold">ZAFIRA SANCTUARY &amp; ACCESS</span>
+                <h2 class="heading-editorial" style="font-size: 3.1rem;">Flagship <em>Location</em></h2>
+            </div>
+
+            <div class="loc-2-grid">
+                <div class="loc-card">
+                    <img src="First Visit Skin Analysis + HydraFacial.jpg" alt="Zafira Floor 1 Clinic">
+                    <strong style="display: block; font-size: 1.05rem; letter-spacing: 0.8px; margin-bottom: 6px;"
+                        id="locCard1Title">ZAFIRA FLAGSHIP CLINIC (LANTAI 1 — AESTHETIC &amp; LASER)</strong>
+                    <p style="font-size: 0.82rem; color: var(--ink-secondary); margin-bottom: 18px;" id="locCard1Addr">
+                        Jl. Boulevard Raya No. 88, Menteng, Jakarta Pusat • Buka Setiap Hari: 09:00 – 20:00 WIB
+                    </p>
+                    <a href="#reservation" class="btn-gold-rect" style="padding: 12px 28px;">Book an Appointment</a>
+                </div>
+
+                <div class="loc-card">
+                    <img src="HAIR & SCALP SPA.jpg" alt="Zafira Floor 2 Hair Spa">
+                    <strong style="display: block; font-size: 1.05rem; letter-spacing: 0.8px; margin-bottom: 6px;"
+                        id="locCard2Title">ZAFIRA PRIVATE SANCTUARY (LANTAI 2 — HAIR &amp; SCALP SPA)</strong>
+                    <p style="font-size: 0.82rem; color: var(--ink-secondary); margin-bottom: 18px;">
+                        Exclusive Japanese Head Spa &amp; Muslimah Private Lounge • Buka Setiap Hari: 09:00 – 20:00 WIB
+                    </p>
+                    <a href="#reservation" class="btn-gold-rect" style="padding: 12px 28px;">Book an Appointment</a>
+                </div>
+            </div>
+
+            <!-- Inside the Clinic Photo Strip -->
+            <div style="margin-top: 48px;">
+                <strong style="font-size: 0.84rem; letter-spacing: 2px; text-transform: uppercase;">Inside Zafira
+                    Clinic ▾</strong>
+                <div class="inside-strip">
+                    <img src="First Visit Skin Analysis + HydraFacial.jpg" alt="Interior 1"
+                        onclick="openImagePreview(this.src, 'Zafira Aesthetic Suite & 3D Skin Analyzer')">
+                    <img src="Ultraformer MPT Full Face Lifting.jpg" alt="Interior 2"
+                        onclick="openImagePreview(this.src, 'Ultraformer MPT & HIFU Lifting Room')">
+                    <img src="Pico Laser Rejuvenation.jpg" alt="Interior 3"
+                        onclick="openImagePreview(this.src, 'Pico Laser & Dermatology Suite')">
+                    <img src="Japanese Head Spa & Scalp Detox.jpg" alt="Interior 4"
+                        onclick="openImagePreview(this.src, 'Floor 2 Japanese Head & Hair Spa')">
+                    <img src="Longevity Program.jpg" alt="Interior 5"
+                        onclick="openImagePreview(this.src, 'Private IV Drip & Longevity Lounge')">
+                </div>
+            </div>
+
+            <!-- Reservation Box -->
+            <div class="booking-dark-box" id="reservation">
+                <div>
+                    <span class="kicker-gold" style="color: var(--champagne-soft);">PRIORITY RESERVATION</span>
+                    <h2 class="heading-editorial" style="color: #FFFFFF; margin-bottom: 16px;">Book Your <em>Private
+                            Consultation</em></h2>
+                    <p style="font-size: 0.88rem; color: rgba(255,255,255,0.8); margin-bottom: 24px;">
+                        Pilih jenis perawatan, dokter, dan jadwal kunjungan Anda di Zafira Aesthetic Clinic. Concierge
+                        kami akan segera mengonfirmasi ketersediaan ruang perawatan via WhatsApp.
+                    </p>
+                    <div style="font-size: 0.84rem; color: var(--champagne-soft); display: grid; gap: 10px;">
+                        <div><i class="fas fa-location-dot" style="margin-right: 10px;"></i> <span
+                                id="resAddressLabel">Jl. Boulevard Raya No. 88, Menteng, Jakarta Pusat (Lantai 1 &amp;
+                                Lantai 2)</span></div>
+                        <div><i class="fas fa-clock" style="margin-right: 10px;"></i> Senin – Minggu: 09.00 – 20.00 WIB
+                        </div>
+                        <div><i class="fas fa-phone" style="margin-right: 10px;"></i> Concierge WA: +62 878-4838-5588
+                        </div>
+                    </div>
+                </div>
+
+                <form onsubmit="submitBiancaBooking(event)" style="display: grid; gap: 13px;">
+                    <input type="text" id="bName" class="input-bianca" placeholder="Nama Lengkap Pasien *" required>
+                    <input type="tel" id="bWa" class="input-bianca" placeholder="Nomor WhatsApp Aktif *" required>
+                    <select id="bTreat" class="input-bianca">
+                        <option value="Ultraformer MPT Full Face Lifting">Treatment: Ultraformer MPT Full Face Lifting
+                        </option>
+                        <option value="Pico Laser Melasma & Glow">Treatment: Pico Laser Melasma &amp; Glow</option>
+                        <option value="Rejuran DNA Salmon Skin Booster">Treatment: Rejuran DNA Salmon Skin Booster
+                        </option>
+                        <option value="First Visit Skin Analysis + HydraFacial">Treatment: First Visit Skin Analysis
+                            + HydraFacial</option>
+                        <option value="Japanese Head & Hair Spa (Lantai 2)">Treatment: Japanese Head &amp; Hair Spa
+                            (Lantai 2)</option>
+                        <option value="Konsultasi Dokter & Analisa Kulit">Konsultasi Dokter &amp; Analisa Kulit</option>
+                    </select>
+                    <select id="bDoc" class="input-bianca">
+                        <option value="Dokter yang Bertugas">Dokter: Sesuai Jadwal Praktik</option>
+                        <option value="dr. Zafira Azzahra, Sp.DVE">dr. Zafira Azzahra, Sp.DVE</option>
+                        <option value="dr. Bagas Prakoso, Dipl. AAAM">dr. Bagas Prakoso, Dipl. AAAM</option>
+                        <option value="dr. Khairunnisa Salsabila">dr. Khairunnisa Salsabila</option>
+                        <option value="dr. Aurelia Paramitha">dr. Aurelia Paramitha</option>
+                    </select>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <input type="date" id="bDate" class="input-bianca" required>
+                        <select id="bTime" class="input-bianca">
+                            <option value="10.00 WIB">10.00 WIB</option>
+                            <option value="13.30 WIB">13.30 WIB</option>
+                            <option value="16.00 WIB">16.00 WIB</option>
+                            <option value="18.30 WIB">18.30 WIB</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-gold-rect"
+                        style="width: 100%; justify-content: center; margin-top: 8px;">
+                        <i class="fab fa-whatsapp"></i> CONFIRM APPOINTMENT
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding-bottom: 32px; border-bottom: 1px solid var(--hairline-dark);">
+                <span id="footerBrandMark"
+                    style="font-size: 1.3rem; letter-spacing: 5px; color: #FFFFFF; text-transform: uppercase;">ZAFIRA</span>
+                <div style="display: flex; gap: 26px; flex-wrap: wrap; font-size: 0.74rem; letter-spacing: 1.8px;">
+                    <a href="#" style="color: #fff; text-decoration: none;">TOP PAGE</a>
+                    <a href="#why-us" style="color: #fff; text-decoration: none;">ABOUT CLINIC</a>
+                    <a href="#location" style="color: #fff; text-decoration: none;">LOCATION</a>
+                    <a href="#popular" style="color: #fff; text-decoration: none;">TREATMENTS</a>
+                    <a href="#faq" style="color: #fff; text-decoration: none;">FAQ</a>
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 26px; font-size: 0.72rem; letter-spacing: 1.5px;">
+                &copy; 2026 <span id="footerCopyBrand">ZAFIRA AESTHETIC CLINIC</span>. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Detail Modal -->
+    <div class="modal-bianca" id="biancaModal" onclick="if(event.target===this) this.style.display='none'">
+        <div class="modal-box-b" id="biancaModalBody"></div>
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/6281234567890" target="_blank" id="waFloatBianca" class="wa-bianca-fab"
+        title="Chat Concierge">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        let clinicWaNumber = "6281234567890";
+
+        const concernTags = {
+            SKIN: ["GLASS SKIN", "DULL SKIN", "DRY SKIN", "OILY SKIN", "COMBINATION SKIN", "SENSITIVE SKIN", "CLOGGED PORES", "ORANGE PEEL SKIN", "MELASMA & HYPERPIGMENTATION", "FRECKLES", "AGE SPOTS", "SKIN DISCOLORATION", "LOOSE SKIN", "NECK SAGGING", "SURGICAL & ACNE SCARS"],
+            FACE: ["DOUBLE CHIN", "JAWLINE CONTOUR", "CHEEK SAGGING", "UNDER-EYE DARK CIRCLES", "FINE LINES & WRINKLES", "SMILE LINES (NASOLABIAL)", "FOREHEAD LINES", "V-SHAPE LIFTING"],
+            HAIR: ["HAIR LOSS & THINNING", "OILY & DANDRUFF SCALP", "SCALP DETOXIFICATION", "DRY & DAMAGED HAIR", "POST-PARTUM HAIR FALL", "BODY SLIMMING & CONTOUR"]
+        };
+
+        window.addEventListener("scroll", () => {
+            const h = document.getElementById("coutureHeader");
+            if (window.scrollY > 50) h.classList.add("scrolled");
+            else h.classList.remove("scrolled");
+        });
+
+        function toggleHeroAudio(btn) {
+            const vid = document.getElementById("heroClinicVideo");
+            vid.muted = !vid.muted;
+            btn.innerHTML = vid.muted
+                ? '<i class="fas fa-volume-xmark"></i>'
+                : '<i class="fas fa-volume-high"></i>';
+        }
+
+        function switchConcernTab(tab, btn) {
+            document.querySelectorAll(".c-tab").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            const box = document.getElementById("concernCloudBox");
+            box.innerHTML = concernTags[tab].map(tag => `
+                <button type="button" class="c-pill" onclick="selectConcernPill('${tag}')">${tag}</button>
+            `).join("");
+        }
+
+        function selectConcernPill(tag) {
+            selectReservationTreat(`Konsultasi Keluhan: ${tag}`);
+        }
+
+        function toggleFaq(btn) {
+            const ans = btn.nextElementSibling;
+            const icon = btn.querySelector("i");
+            const isOpen = ans.style.display === "block";
+            ans.style.display = isOpen ? "none" : "block";
+            icon.className = isOpen ? "fas fa-plus" : "fas fa-minus";
+        }
+
+        function openTreatPopup(title) {
+            document.getElementById("biancaModalBody").innerHTML = `
+                <button type="button" class="close-b" onclick="document.getElementById('biancaModal').style.display='none'">&times;</button>
+                <div style="background: var(--noir-velvet); color: #fff; padding: 38px 34px; border-bottom: 1px solid rgba(201,165,92,0.3);">
+                    <span class="kicker-gold" style="color: var(--champagne-soft);">MEDICAL PROTOCOL</span>
+                    <h2 style="font-family: var(--font-editorial); font-size: 2.3rem; font-weight: 400;">${title}</h2>
+                </div>
+                <div style="padding: 32px 34px;">
+                    <p style="font-size: 0.9rem; color: var(--ink-secondary); line-height: 1.8; margin-bottom: 24px;">
+                        Prosedur <strong>${title}</strong> dilakukan langsung oleh dokter estetika tersertifikasi menggunakan perangkat medis berstandar internasional untuk hasil presisi, aman, dan nyaman tanpa waktu pemulihan yang lama.
+                    </p>
+                    <button type="button" class="btn-gold-rect" style="width: 100%; justify-content: center;" onclick="document.getElementById('biancaModal').style.display='none'; selectReservationTreat('${title}');">
+                        RESERVASI PROTOCOL INI SEKARANG &rarr;
+                    </button>
+                </div>
+            `;
+            document.getElementById("biancaModal").style.display = "flex";
+        }
+
+        function openImagePreview(src, caption) {
+            document.getElementById("biancaModalBody").innerHTML = `
+                <button type="button" class="close-b" onclick="document.getElementById('biancaModal').style.display='none'">&times;</button>
+                <img src="${src}" alt="${caption}" style="width: 100%; max-height: 440px; object-fit: cover; display: block;">
+                <div style="padding: 22px 28px; background: var(--noir-velvet); color: #FFFFFF; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <span class="kicker-gold" style="color: var(--champagne-soft); margin-bottom: 2px;">CLINIC INTERIOR</span>
+                        <strong style="font-family: var(--font-editorial); font-size: 1.45rem; font-weight: 400;">${caption}</strong>
+                    </div>
+                    <a href="#reservation" onclick="document.getElementById('biancaModal').style.display='none'" class="btn-gold-rect" style="padding: 10px 20px;">Book Visit</a>
+                </div>
+            `;
+            document.getElementById("biancaModal").style.display = "flex";
+        }
+
+        function openArticle(title) {
+            openTreatPopup(title);
+        }
+
+        function selectReservationTreat(val) {
+            const sel = document.getElementById("bTreat");
+            let matched = false;
+            for (let i = 0; i < sel.options.length; i++) {
+                if (sel.options[i].value.toLowerCase().includes(val.toLowerCase()) || val.toLowerCase().includes(sel.options[i].value.toLowerCase())) {
+                    sel.selectedIndex = i;
+                    matched = true;
+                    break;
+                }
+            }
+            if (!matched) {
+                const opt = document.createElement("option");
+                opt.value = val;
+                opt.text = val;
+                sel.add(opt);
+                sel.value = val;
+            }
+            document.getElementById("reservation").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function selectReservationDoc(doc) {
+            const sel = document.getElementById("bDoc");
+            for (let i = 0; i < sel.options.length; i++) {
+                if (sel.options[i].value === doc) {
+                    sel.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById("reservation").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function submitBiancaBooking(e) {
+            e.preventDefault();
+            const brand = document.getElementById("navBrandMark").textContent;
+            const msg = encodeURIComponent(`Halo Concierge *${brand}*, saya ingin reservasi jadwal perawatan:\n\n• Nama: ${document.getElementById("bName").value}\n• No. WA: ${document.getElementById("bWa").value}\n• Layanan: ${document.getElementById("bTreat").value}\n• Dokter: ${document.getElementById("bDoc").value}\n• Tanggal & Jam: ${document.getElementById("bDate").value} (${document.getElementById("bTime").value})\n\nMohon konfirmasi ketersediaan jadwalnya. Terima kasih.`);
+            window.open(`https://wa.me/${clinicWaNumber}?text=${msg}`, "_blank");
+        }
+
+        function applyCustomBrand(brand, city, wa) {
+            if (brand) {
+                const up = brand.toUpperCase();
+                document.getElementById("navBrandMark").textContent = up;
+                document.getElementById("navBrandMonogram").textContent = up.charAt(0);
+                document.getElementById("footerBrandMark").textContent = up;
+                document.getElementById("footerCopyBrand").textContent = up;
+                document.getElementById("whyBrandHeading").innerHTML = `Why <em>${brand}?</em>`;
+                document.title = `${brand} — The Art of Beauty & Aesthetic Longevity`;
+            }
+            if (city) {
+                document.getElementById("heroSubLoc").textContent = `MEDICAL BEAUTY • ${city.toUpperCase()} FLAGSHIP CLINIC`;
+                document.getElementById("locCard1Addr").textContent = `Klinik Utama ${city} • Opening Hours: 09:00 AM – 08:00 PM`;
+                document.getElementById("resAddressLabel").textContent = `Klinik Utama ${city} (Lantai 1 Estetika & Lantai 2 Hair Spa)`;
+            }
+            if (wa) {
+                const clean = wa.replace(/[^0-9]/g, "");
+                if (clean) {
+                    clinicWaNumber = clean;
+                    document.getElementById("waFloatBianca").href = `https://wa.me/${clean}`;
+                }
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const p = new URLSearchParams(window.location.search);
+            if (p.get("brand") || p.get("city") || p.get("wa")) {
+                applyCustomBrand(p.get("brand"), p.get("city"), p.get("wa"));
+            }
+            switchConcernTab("SKIN", document.querySelector(".c-tab"));
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add("visible");
+                });
+            }, { threshold: 0.12 });
+            document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+        });
+
+        function filterPopularCards(category, btn) {
+            document.querySelectorAll(".pop-filter-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            document.querySelectorAll("#popularCardsGrid .pop-num-card").forEach(card => {
+                if (category === "ALL" || card.getAttribute("data-pop-cat") === category) {
+                    card.style.display = "flex";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+
+        document.querySelectorAll("#kineticPillars .pillar-navy-card").forEach(card => {
+            card.addEventListener("mousemove", e => {
+                const rect = card.getBoundingClientRect();
+                card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+                card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+            });
+        });
+
+        const concernProtocols = {
+            SKIN: [
+                {
+                    tag: "GLASS SKIN",
+                    protocol: "Pico Laser Toning + Aqua Peel Infusion",
+                    desc: "Kombinasi eksfoliasi vakum pori dan laser picosecond berenergi lembut untuk menghasilkan tekstur kulit bening, lembap, dan memantulkan cahaya.",
+                    duration: "45 Menit • Tanpa Downtime",
+                    price: "Mulai Rp 1.250.000",
+                    img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "MELASMA & HYPERPIGMENTATION",
+                    protocol: "PicoSure® Melasma & Pigment Protocol",
+                    desc: "Menargetkan pigmen melanin membandel di lapisan dermis secara selektif tanpa melukai jaringan kulit sehat di sekitarnya.",
+                    duration: "30 Menit • 3–5 Sesi Optimal",
+                    price: "Mulai Rp 1.450.000",
+                    img: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "CLOGGED PORES & DULL SKIN",
+                    protocol: "HydraFacial® Medical Vortex Cleansing",
+                    desc: "Mengangkat komedo, sebum teroksidasi, dan sel kulit mati secara tuntas dilanjutkan infus serum peptida antioksidan.",
+                    duration: "60 Menit • Instan Glowing",
+                    price: "Mulai Rp 650.000",
+                    img: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "SENSITIVE SKIN BARRIER",
+                    protocol: "Rejuran® Healer DNA Salmon Booster",
+                    desc: "Polinukleotida murni yang menenangkan kemerahan, menebalkan lapisan epidermis yang tipis, dan mengembalikan kelembapan alami.",
+                    duration: "40 Menit • Cellular Repair",
+                    price: "Mulai Rp 1.850.000",
+                    img: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "ACNE & SURGICAL SCARS",
+                    protocol: "Fractional Pico + Subcision Scar Revision",
+                    desc: "Melepaskan jaringan ikat bopeng sekaligus merangsang pembentukan kolagen baru agar permukaan kulit kembali rata dan halus.",
+                    duration: "50 Menit • Dermatologist Care",
+                    price: "Mulai Rp 1.650.000",
+                    img: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "AGE SPOTS & FRECKLES",
+                    protocol: "Dual-Wavelength Spot Laser + Tranexamic",
+                    desc: "Menyamarkan bintik hitam akibat paparan sinar UV dan penuaan dini dengan akurasi tinggi.",
+                    duration: "30 Menit • Minim Kemerahan",
+                    price: "Mulai Rp 1.150.000",
+                    img: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=85"
+                }
+            ],
+            FACE: [
+                {
+                    tag: "DOUBLE CHIN & NECK SAGGING",
+                    protocol: "Ultraformer MPT V-Line & Submental Lift",
+                    desc: "Gelombang Micro-Pulsed Ultrasound menembus lapisan SMAS untuk mengencangkan area bawah dagu dan leher tanpa sayatan.",
+                    duration: "45 Menit • Tanpa Downtime",
+                    price: "Mulai Rp 3.500.000",
+                    img: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "JAWLINE V-SHAPE CONTOUR",
+                    protocol: "Botox® Masseter + MPT Contouring",
+                    desc: "Merelaksasi otot rahang yang tegas dan mengencangkan jaringan pipi bawah untuk siluet wajah V-shape yang proporsional.",
+                    duration: "30 Menit • Hasil Natural",
+                    price: "Mulai Rp 2.200.000",
+                    img: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "FINE LINES & WRINKLES",
+                    protocol: "Precision Anti-Wrinkle & Exosome Therapy",
+                    desc: "Menghaluskan garis ekspresi di area dahi, sudut mata, dan garis senyum tanpa membuat ekspresi wajah terasa kaku.",
+                    duration: "35 Menit • Long-Lasting",
+                    price: "Mulai Rp 1.950.000",
+                    img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "UNDER-EYE DARK CIRCLES",
+                    protocol: "Rejuran® I Eye Rejuvenation",
+                    desc: "Formula khusus area mata sensitif untuk mencerahkan lingkaran gelap dan mengencangkan kerutan halus di bawah mata.",
+                    duration: "30 Menit • Gentle Protocol",
+                    price: "Mulai Rp 1.750.000",
+                    img: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=85"
+                }
+            ],
+            HAIR: [
+                {
+                    tag: "HAIR LOSS & THINNING",
+                    protocol: "Clinical Hair Growth Peptide Mesotherapy",
+                    desc: "Menutrisi langsung folikel rambut yang melemah dengan faktor pertumbuhan peptida untuk menghentikan kerontokan dan menumbuhkan anak rambut.",
+                    duration: "45 Menit • Trichology Care",
+                    price: "Mulai Rp 950.000",
+                    img: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "SCALP DETOX & DANDRUFF",
+                    protocol: "Japanese Head & Scalp Spa (Floor 2)",
+                    desc: "Analisa kamera mikroskop folikel, pembersihan mendalam kulit kepala dengan nano-mist steam hangat, serta pijat akupresur privat.",
+                    duration: "75 Menit • Floor 2 Sanctuary",
+                    price: "Mulai Rp 450.000",
+                    img: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "POST-PARTUM HAIR FALL",
+                    protocol: "Exosome Scalp Regeneration + Head Spa",
+                    desc: "Pemulihan siklus pertumbuhan rambut pasca melahirkan secara aman dengan terapi seluler dan nutrisi botani Jepang.",
+                    duration: "60 Menit • Privat Muslimah",
+                    price: "Mulai Rp 1.350.000",
+                    img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85"
+                },
+                {
+                    tag: "BODY SLIMMING & CONTOUR",
+                    protocol: "Ultraformer MPT Body Sculpting",
+                    desc: "Mengencangkan kulit lengan, perut, dan paha sekaligus membantu mengurangi lapisan lemak membandel secara non-invasif.",
+                    duration: "60 Menit • Non-Surgical",
+                    price: "Mulai Rp 3.800.000",
+                    img: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85"
+                }
+            ]
+        };
+
+        let activeConcernTab = "SKIN";
+
+        function renderConcernPills(items) {
+            const box = document.getElementById("concernCloudBox");
+            if (!items.length) {
+                box.innerHTML = `<p style="font-size:0.84rem; color:rgba(255,255,255,0.65);">Keluhan tidak ditemukan. Silakan pilih kategori lain atau konsultasikan langsung dengan dokter kami.</p>`;
+                return;
+            }
+            box.innerHTML = items.map((item, idx) => `
+                <button type="button" class="c-pill ${idx === 0 ? 'selected' : ''}"
+                    onclick="selectConcernItem('${item.tag}', this)">${item.tag}</button>
+            `).join("");
+            renderPrescriptionCard(items[0]);
+        }
+
+        function switchConcernTab(tab, btn) {
+            activeConcernTab = tab;
+            document.querySelectorAll(".c-tab").forEach(b => b.classList.remove("active"));
+            if (btn) btn.classList.add("active");
+            const searchInput = document.getElementById("concernSearchInput");
+            if (searchInput) searchInput.value = "";
+            renderConcernPills(concernProtocols[tab]);
+        }
+
+        function filterConcernSearch(keyword) {
+            const q = keyword.trim().toLowerCase();
+            if (!q) {
+                renderConcernPills(concernProtocols[activeConcernTab]);
+                return;
+            }
+            const allItems = [...concernProtocols.SKIN, ...concernProtocols.FACE, ...concernProtocols.HAIR];
+            const filtered = allItems.filter(x =>
+                x.tag.toLowerCase().includes(q) ||
+                x.protocol.toLowerCase().includes(q) ||
+                x.desc.toLowerCase().includes(q)
+            );
+            renderConcernPills(filtered);
+        }
+
+        function selectConcernItem(tagName, btn) {
+            document.querySelectorAll("#concernCloudBox .c-pill").forEach(p => p.classList.remove("selected"));
+            if (btn) btn.classList.add("selected");
+            const allItems = [...concernProtocols.SKIN, ...concernProtocols.FACE, ...concernProtocols.HAIR];
+            const found = allItems.find(x => x.tag === tagName);
+            if (found) renderPrescriptionCard(found);
+        }
+
+        function renderPrescriptionCard(item) {
+            document.getElementById("concernPrescriptionCard").innerHTML = `
+                <div class="rx-photo-box">
+                    <span class="rx-badge-top">DOCTOR RECOMMENDED PROTOCOL</span>
+                    <img src="${item.img}" alt="${item.protocol}">
+                </div>
+                <div class="rx-body-content">
+                    <span class="rx-concern-label">TARGET CONCERN: ${item.tag}</span>
+                    <h3 class="rx-protocol-title">${item.protocol}</h3>
+                    <p class="rx-protocol-desc">${item.desc}</p>
+                    <div class="rx-specs-grid">
+                        <div class="rx-spec-item">
+                            <small>Duration &amp; Recovery</small>
+                            <strong>${item.duration}</strong>
+                        </div>
+                        <div class="rx-spec-item">
+                            <small>Estimated Investment</small>
+                            <strong>${item.price}</strong>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-gold-rect" style="width: 100%; justify-content: center;"
+                        onclick="selectReservationTreat('${item.protocol}')">
+                        BOOK THIS PROTOCOL &rarr;
+                    </button>
+                </div>
+            `;
+        }
+
+
+        
+    </script>
+</body>
+
+</html>
