@@ -2943,11 +2943,6 @@
     <script>
         let clinicWaNumber = "6281234567890";
 
-        const concernTags = {
-            SKIN: ["GLASS SKIN", "DULL SKIN", "DRY SKIN", "OILY SKIN", "COMBINATION SKIN", "SENSITIVE SKIN", "CLOGGED PORES", "ORANGE PEEL SKIN", "MELASMA & HYPERPIGMENTATION", "FRECKLES", "AGE SPOTS", "SKIN DISCOLORATION", "LOOSE SKIN", "NECK SAGGING", "SURGICAL & ACNE SCARS"],
-            FACE: ["DOUBLE CHIN", "JAWLINE CONTOUR", "CHEEK SAGGING", "UNDER-EYE DARK CIRCLES", "FINE LINES & WRINKLES", "SMILE LINES (NASOLABIAL)", "FOREHEAD LINES", "V-SHAPE LIFTING"],
-            HAIR: ["HAIR LOSS & THINNING", "OILY & DANDRUFF SCALP", "SCALP DETOXIFICATION", "DRY & DAMAGED HAIR", "POST-PARTUM HAIR FALL", "BODY SLIMMING & CONTOUR"]
-        };
 
         window.addEventListener("scroll", () => {
             const h = document.getElementById("coutureHeader");
@@ -2963,18 +2958,7 @@
                 : '<i class="fas fa-volume-high"></i>';
         }
 
-        function switchConcernTab(tab, btn) {
-            document.querySelectorAll(".c-tab").forEach(b => b.classList.remove("active"));
-            btn.classList.add("active");
-            const box = document.getElementById("concernCloudBox");
-            box.innerHTML = concernTags[tab].map(tag => `
-                <button type="button" class="c-pill" onclick="selectConcernPill('${tag}')">${tag}</button>
-            `).join("");
-        }
-
-        function selectConcernPill(tag) {
-            selectReservationTreat(`Konsultasi Keluhan: ${tag}`);
-        }
+       
 
         function toggleFaq(btn) {
             const ans = btn.nextElementSibling;
@@ -3089,7 +3073,7 @@
             if (p.get("brand") || p.get("city") || p.get("wa")) {
                 applyCustomBrand(p.get("brand"), p.get("city"), p.get("wa"));
             }
-            switchConcernTab("SKIN", document.querySelector(".c-tab"));
+           
 
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -3315,8 +3299,7 @@
             `;
         }
 
-
-        
+        switchConcernTab("SKIN", document.querySelector(".c-tab"));
     </script>
 </body>
 
